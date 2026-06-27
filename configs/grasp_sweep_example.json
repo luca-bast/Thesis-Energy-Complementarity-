@@ -1,0 +1,26 @@
+{
+  "project_root": ".",
+  "output_dir": "Results/grasp_sweep/example_run",
+  "results_csv": "grasp_results.csv",
+  "log_file": "grasp_sweep.log",
+  "use_all_regions": true,
+  "use_full_neighbours": false,
+  "year": 2018,
+  "grasp_restarts": 50,
+  "iterations": 200,
+  "best_options_nr": 10,
+  "phase_3": true,
+  "metrics": [
+    {"metric_name": "darklull"},
+    {"metric_name": "lp_error", "metric_param": 1.0},
+    {"metric_name": "lolp"},
+    {"metric_name": "extremevalue_longest_darklull"},
+    {"metric_name": "max_storage"},
+    {"metric_name": "cantor_tvci_one_minus_index"},
+    {"metric_name": "extremevalue_perc_days_under_x", "metric_param": 0.3},
+    {"metric_name": "pearson_one_minus_r"}
+  ],
+  "target_sizes": [62, 64, 66, 68],
+  "algorithms": ["forward", "reverse"],
+  "solve_modes": ["full_fixed_vres"]
+}

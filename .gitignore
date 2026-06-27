@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Gurobi license (keep local only)
+gurobi.lic
+
+# Results / logs (clean manually before commit if desired)
+Results/*
+!Results/.gitkeep
+Results_*/
+*.out
+*.log
+
+# IDE
+.cursor/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
