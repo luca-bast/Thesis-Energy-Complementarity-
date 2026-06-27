@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "run_context": {
+    "prefix": "reg_K30_year2018_origin_mean_representation_local_search_metric_spearman_one_minus_rho_task4",
+    "mode": "regular",
+    "clustering_algorithm": "k_means",
+    "year": 2018,
+    "no_typical_periods": 30,
+    "hours_per_period": 24,
+    "n_segment_clusters": 365,
+    "simple_formulation_requested": true,
+    "simple_formulation_effective": true,
+    "simple_formulation": true,
+    "precise_hydrogen": false,
+    "precise_hydrogen_full": false,
+    "full_hydrogen_original_period_hours": 24,
+    "storage_capacity_formulation": "simple_intra_minmax_envelope",
+    "solve_38regions": true,
+    "use_all_regions": true,
+    "use_full_neighbours": false,
+    "represent_by_actual_typical_periods": false,
+    "assignment_method": "local_search",
+    "metric_name": "spearman_one_minus_rho",
+    "metric_param": null,
+    "metric_series_extension": "global_sum",
+    "estimation_deviation_perc": null,
+    "gurobi_method": 2,
+    "gurobi_crossover": 0,
+    "gurobi_numeric_focus": null,
+    "gurobi_scale_flag": null,
+    "gurobi_aggregate": null,
+    "gurobi_mip_gap": null,
+    "gurobi_tune": false,
+    "gurobi_use_hints": false,
+    "start_utc": "2026-05-10T12:12:01Z",
+    "machine": {
+      "hostname": "n23m0209.hpc.itc.rwth-aachen.de",
+      "platform": "Linux-5.14.0-570.58.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "python_version": "3.9.21",
+      "processor": "x86_64",
+      "pid": 210379,
+      "cwd": "/rwthfs/rz/cluster/home/otr70680/rootnode",
+      "cpu_count_logical": 96,
+      "cpu_count_physical": 96,
+      "ram_total_bytes": 269513719808,
+      "ram_available_bytes": 172552777728
+    }
+  },
+  "timing_s": {
+    "data_loading_s": 0.22103679180145264
+  },
+  "memory_bytes": {
+    "data_loading_rss_before_bytes": 141705216,
+    "data_loading_rss_after_bytes": 180248576,
+    "data_loading_rss_peak_bytes": 180248576
+  },
+  "gurobi": {},
+  "pipeline": {
+    "common": {
+      "mode": "regular"
+    }
+  }
+}

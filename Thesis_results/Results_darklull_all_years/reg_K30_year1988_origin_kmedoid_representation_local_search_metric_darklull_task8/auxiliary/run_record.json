@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "run_context": {
+    "prefix": "reg_K30_year1988_origin_kmedoid_representation_local_search_metric_darklull_task8",
+    "mode": "regular",
+    "clustering_algorithm": "k_medoids",
+    "year": 1988,
+    "no_typical_periods": 30,
+    "hours_per_period": 24,
+    "n_segment_clusters": 365,
+    "simple_formulation_requested": true,
+    "simple_formulation_effective": true,
+    "simple_formulation": true,
+    "precise_hydrogen": false,
+    "precise_hydrogen_full": false,
+    "full_hydrogen_original_period_hours": 24,
+    "storage_capacity_formulation": "simple_intra_minmax_envelope",
+    "solve_38regions": true,
+    "use_all_regions": true,
+    "use_full_neighbours": false,
+    "represent_by_actual_typical_periods": true,
+    "assignment_method": "local_search",
+    "metric_name": "darklull",
+    "metric_param": null,
+    "metric_series_extension": "global_sum",
+    "estimation_deviation_perc": null,
+    "gurobi_method": 2,
+    "gurobi_crossover": 0,
+    "gurobi_numeric_focus": null,
+    "gurobi_scale_flag": null,
+    "gurobi_aggregate": null,
+    "gurobi_mip_gap": null,
+    "gurobi_tune": false,
+    "gurobi_use_hints": false,
+    "start_utc": "2026-05-12T15:44:57Z",
+    "machine": {
+      "hostname": "n23m0384.hpc.itc.rwth-aachen.de",
+      "platform": "Linux-5.14.0-570.58.1.el9_6.x86_64-x86_64-with-glibc2.34",
+      "python_version": "3.9.21",
+      "processor": "x86_64",
+      "pid": 412742,
+      "cwd": "/rwthfs/rz/cluster/home/otr70680/rootnode",
+      "cpu_count_logical": 96,
+      "cpu_count_physical": 96,
+      "ram_total_bytes": 269513732096,
+      "ram_available_bytes": 193610010624
+    }
+  },
+  "timing_s": {
+    "data_loading_s": 0.3270475473254919
+  },
+  "memory_bytes": {
+    "data_loading_rss_before_bytes": 132988928,
+    "data_loading_rss_after_bytes": 174694400,
+    "data_loading_rss_peak_bytes": 174694400
+  },
+  "gurobi": {},
+  "pipeline": {
+    "common": {
+      "mode": "regular"
+    }
+  }
+}

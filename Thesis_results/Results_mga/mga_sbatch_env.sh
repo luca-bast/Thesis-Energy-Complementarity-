@@ -1,0 +1,14 @@
+export PROJECT_ROOT=/home/otr70680/rootnode
+export OPTIMAL_TAC=99.8636
+export EPSILON_VALUES=0\,0.01\,0.02\,0.03\,0.04\,0.05
+export MGA_OBJECTIVES=total_vres_capacity_installed\,total_pv_installed\,total_onshore_wind_installed\,total_offshore_wind_installed\,total_liion_capacity_installed\,total_salt_cavern_storage_installed\,total_link_capacity_installed
+export MGA_DIRECTIONS=min\,max
+export YEAR=2018
+export INPUT_FOLDER=_01InputData
+export USE_FULL_REGIONS=true
+export USE_FULL_NEIGHBOURS=false
+export PRECISE_HYDROGEN_FULL=false
+export HYDROGEN_ORIGINAL_PERIOD_HOURS=24
+export OUT_CSV=/home/otr70680/rootnode/Results_full_mga_rerun_di/mga_runtime_summary.csv
+export PYTHONPATH=/home/otr70680/rootnode:/home/otr70680/rootnode:
+export GRB_LICENSE_FILE=/home/otr70680/rootnode/gurobi.lic
