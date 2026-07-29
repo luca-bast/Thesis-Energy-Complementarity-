@@ -9,6 +9,8 @@ There are also several analytics tools to analyse and compare soltutions.
 
 Code is mostly run from [main.py](http://main.py). Underneith is explained how each branch is ran. ESOM and pre-selection codes are run from configs csv files tsa_config.csv and grasp_tasks.csv, where one row encodes parameters for one instance. The heuristic is ran according to the configurations and the model is optionally solved immetiately afterwards. Key features of the result is saved in Results folder, where each instance gets an own subfolder.
 
+Before running, add a Gurobi licence gurobi.lic inside the main rep. 
+
 Pipeline branches are ran as follows:
 
 ### 1. Full ESOM (no aggregation)
@@ -106,13 +108,6 @@ Takes a prior `run_record.json` with `lp_key_decisions`, fixes (or restricts to)
 
 ## Unit checks
 
-From this directory, run individual scripts, e.g.:
+Some unit tests are included in unit_tests/.  
+These test key functions of frameworks, such as metric evaluation and aggregation building, by testing them against a "by-hand" version, which doesn't rely on shared machinery. 
 
-```bash
-python unit_tests/metric_score_hand.py
-python unit_tests/ls_one_swap_objective_hand.py
-python unit_tests/partition_means_hand.py
-python unit_tests/partition_one_move_objective_hand.py
-```
-
-These compare functions used in algorithms against slower but more direct functions.
