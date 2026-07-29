@@ -3,7 +3,7 @@
 Master Thesis repository by Luca Bast
 
 This repository contains code that was used for the computational study of the thesis. The main goal is to solve an energy system optimization model, either directly or indirectly by using some heuristc.  
-The main heuristic is temporal aggregation, with a variety of possible configurations supoorted by the implementation. The other main branch is a pre-selection framework that removes a number of VRES tiem series before solving the full model. 
+The main heuristic is temporal aggregation, with a variety of possible configurations supported by the implementation. The other main branch is a pre-selection framework that removes a number of VRES time series before solving the full model. 
 
 There are also several analytics tools to analyse and compare soltutions. 
 
