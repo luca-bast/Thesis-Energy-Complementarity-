@@ -1,0 +1,59 @@
+Replay task 1: /home/otr70680/Results/kmed_kmed_all_years/reg_K30_year1981_kmeds_kmed_efficiency_metric_task153/run_record.json
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 36.66s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922276 rows, 1787465 columns and 9422078 nonzeros
+Model fingerprint: 0xdcf7ba96
+Coefficient statistics:
+  Matrix range     [1e-03, 2e+01]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e-06, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 2568230 rows and 695 columns
+Presolve time: 0.64s
+
+Barrier solved model in 0 iterations and 0.64 seconds (0.84 work units)
+Model is infeasible
+{
+  "band_epsilon": null,
+  "feasibility_only": true,
+  "run_record_path": "/rwthfs/rz/cluster/home/otr70680/Results/kmed_kmed_all_years/reg_K30_year1981_kmeds_kmed_efficiency_metric_task153/run_record.json",
+  "prefix": "reg_K30_year1981_kmeds_kmed_efficiency_metric_task153",
+  "source_task_id": 153,
+  "year": 1981,
+  "tsa": true,
+  "solver_mode": "medoid",
+  "metric_name": "efficiency_metric",
+  "source_tac": 94.46092319771226,
+  "status": 3,
+  "replay_tac": null,
+  "runtime_s": 0.63714599609375,
+  "model_build_time_s": 36.65772271808237,
+  "feasible": false,
+  "summary_csv": "/home/otr70680/Results/kmed_kmed_all_years/replay_summary_band0_feas.csv"
+}
+DONE replay task_id=1 -> /home/otr70680/Results/kmed_kmed_all_years/replay_summary_band0_feas.csv

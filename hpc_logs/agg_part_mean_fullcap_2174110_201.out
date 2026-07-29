@@ -1,0 +1,509 @@
+local_search partition-mean: building day cache...
+local_search partition-mean: precomputing original metric baselines...
+local_search partition-mean: metric='lolp', K=30, n_periods=365, n_restarts=20, passes=until local optimum
+restart 1/20 (random): initial objective=0.00126041
+  pass 1: objective=0.00041756, moves_in_pass=340, total_moves=340
+  pass 2: objective=0.000262894, moves_in_pass=143, total_moves=483
+  pass 3: objective=0.000232104, moves_in_pass=74, total_moves=557
+  pass 4: objective=0.000227082, moves_in_pass=32, total_moves=589
+  pass 5: objective=0.000222386, moves_in_pass=31, total_moves=620
+  pass 6: objective=0.000217733, moves_in_pass=20, total_moves=640
+  pass 7: objective=0.000211192, moves_in_pass=34, total_moves=674
+  pass 8: objective=0.000201552, moves_in_pass=34, total_moves=708
+  pass 9: objective=0.000194541, moves_in_pass=31, total_moves=739
+  pass 10: objective=0.000190809, moves_in_pass=14, total_moves=753
+  pass 11: objective=0.000189755, moves_in_pass=9, total_moves=762
+  pass 12: objective=0.000188934, moves_in_pass=7, total_moves=769
+  pass 13: objective=0.000188669, moves_in_pass=7, total_moves=776
+  pass 14: objective=0.000188586, moves_in_pass=2, total_moves=778
+  pass 15: objective=0.000188564, moves_in_pass=1, total_moves=779
+  pass 16: objective=0.000188564, moves_in_pass=0, total_moves=779
+restart 1/20 (random) done: objective=0.000188564, moves=779, passes=16
+restart 2/20 (random): initial objective=0.00124707
+  pass 1: objective=0.000406621, moves_in_pass=331, total_moves=331
+  pass 2: objective=0.000254103, moves_in_pass=163, total_moves=494
+  pass 3: objective=0.000231265, moves_in_pass=66, total_moves=560
+  pass 4: objective=0.000223793, moves_in_pass=35, total_moves=595
+  pass 5: objective=0.000216931, moves_in_pass=31, total_moves=626
+  pass 6: objective=0.000208429, moves_in_pass=41, total_moves=667
+  pass 7: objective=0.000200997, moves_in_pass=29, total_moves=696
+  pass 8: objective=0.000193075, moves_in_pass=34, total_moves=730
+  pass 9: objective=0.0001853, moves_in_pass=22, total_moves=752
+  pass 10: objective=0.000184936, moves_in_pass=5, total_moves=757
+  pass 11: objective=0.0001848, moves_in_pass=6, total_moves=763
+  pass 12: objective=0.000184715, moves_in_pass=2, total_moves=765
+  pass 13: objective=0.000184701, moves_in_pass=1, total_moves=766
+  pass 14: objective=0.000184701, moves_in_pass=0, total_moves=766
+restart 2/20 (random) done: objective=0.000184701, moves=766, passes=14
+restart 3/20 (random): initial objective=0.00124199
+  pass 1: objective=0.000361553, moves_in_pass=331, total_moves=331
+  pass 2: objective=0.000261242, moves_in_pass=137, total_moves=468
+  pass 3: objective=0.000238437, moves_in_pass=62, total_moves=530
+  pass 4: objective=0.000220813, moves_in_pass=50, total_moves=580
+  pass 5: objective=0.000210002, moves_in_pass=40, total_moves=620
+  pass 6: objective=0.000202177, moves_in_pass=34, total_moves=654
+  pass 7: objective=0.000194257, moves_in_pass=33, total_moves=687
+  pass 8: objective=0.000186919, moves_in_pass=19, total_moves=706
+  pass 9: objective=0.000186311, moves_in_pass=6, total_moves=712
+  pass 10: objective=0.000186304, moves_in_pass=1, total_moves=713
+  pass 11: objective=0.000186304, moves_in_pass=0, total_moves=713
+restart 3/20 (random) done: objective=0.000186304, moves=713, passes=11
+restart 4/20 (random): initial objective=0.00127129
+  pass 1: objective=0.000379645, moves_in_pass=343, total_moves=343
+  pass 2: objective=0.00028308, moves_in_pass=133, total_moves=476
+  pass 3: objective=0.000256452, moves_in_pass=82, total_moves=558
+  pass 4: objective=0.000246759, moves_in_pass=40, total_moves=598
+  pass 5: objective=0.000244346, moves_in_pass=19, total_moves=617
+  pass 6: objective=0.000242716, moves_in_pass=18, total_moves=635
+  pass 7: objective=0.000238494, moves_in_pass=25, total_moves=660
+  pass 8: objective=0.000233533, moves_in_pass=28, total_moves=688
+  pass 9: objective=0.000225316, moves_in_pass=36, total_moves=724
+  pass 10: objective=0.000221418, moves_in_pass=25, total_moves=749
+  pass 11: objective=0.000217812, moves_in_pass=21, total_moves=770
+  pass 12: objective=0.000214367, moves_in_pass=16, total_moves=786
+  pass 13: objective=0.000207693, moves_in_pass=14, total_moves=800
+  pass 14: objective=0.000205131, moves_in_pass=19, total_moves=819
+  pass 15: objective=0.000202118, moves_in_pass=11, total_moves=830
+  pass 16: objective=0.000201574, moves_in_pass=7, total_moves=837
+  pass 17: objective=0.000201352, moves_in_pass=1, total_moves=838
+  pass 18: objective=0.000201352, moves_in_pass=0, total_moves=838
+restart 4/20 (random) done: objective=0.000201352, moves=838, passes=18
+restart 5/20 (random): initial objective=0.00123392
+  pass 1: objective=0.000411773, moves_in_pass=343, total_moves=343
+  pass 2: objective=0.000268407, moves_in_pass=156, total_moves=499
+  pass 3: objective=0.000239997, moves_in_pass=64, total_moves=563
+  pass 4: objective=0.000234628, moves_in_pass=36, total_moves=599
+  pass 5: objective=0.000232104, moves_in_pass=28, total_moves=627
+  pass 6: objective=0.000224255, moves_in_pass=43, total_moves=670
+  pass 7: objective=0.000215931, moves_in_pass=43, total_moves=713
+  pass 8: objective=0.000206309, moves_in_pass=40, total_moves=753
+  pass 9: objective=0.000195911, moves_in_pass=35, total_moves=788
+  pass 10: objective=0.000193645, moves_in_pass=15, total_moves=803
+  pass 11: objective=0.000190587, moves_in_pass=14, total_moves=817
+  pass 12: objective=0.00018971, moves_in_pass=14, total_moves=831
+  pass 13: objective=0.000188459, moves_in_pass=9, total_moves=840
+  pass 14: objective=0.00018801, moves_in_pass=5, total_moves=845
+  pass 15: objective=0.000187642, moves_in_pass=4, total_moves=849
+  pass 16: objective=0.000187198, moves_in_pass=5, total_moves=854
+  pass 17: objective=0.000186789, moves_in_pass=5, total_moves=859
+  pass 18: objective=0.000186647, moves_in_pass=3, total_moves=862
+  pass 19: objective=0.000186647, moves_in_pass=0, total_moves=862
+restart 5/20 (random) done: objective=0.000186647, moves=862, passes=19
+restart 6/20 (random): initial objective=0.0012559
+  pass 1: objective=0.000382063, moves_in_pass=344, total_moves=344
+  pass 2: objective=0.00025979, moves_in_pass=146, total_moves=490
+  pass 3: objective=0.000233555, moves_in_pass=60, total_moves=550
+  pass 4: objective=0.00022434, moves_in_pass=30, total_moves=580
+  pass 5: objective=0.000218565, moves_in_pass=24, total_moves=604
+  pass 6: objective=0.000212187, moves_in_pass=39, total_moves=643
+  pass 7: objective=0.000200474, moves_in_pass=34, total_moves=677
+  pass 8: objective=0.000192799, moves_in_pass=30, total_moves=707
+  pass 9: objective=0.000184221, moves_in_pass=25, total_moves=732
+  pass 10: objective=0.000183146, moves_in_pass=5, total_moves=737
+  pass 11: objective=0.000183067, moves_in_pass=2, total_moves=739
+  pass 12: objective=0.000183067, moves_in_pass=0, total_moves=739
+restart 6/20 (random) done: objective=0.000183067, moves=739, passes=12
+restart 7/20 (random): initial objective=0.00127122
+  pass 1: objective=0.000388275, moves_in_pass=334, total_moves=334
+  pass 2: objective=0.00025966, moves_in_pass=156, total_moves=490
+  pass 3: objective=0.000234181, moves_in_pass=67, total_moves=557
+  pass 4: objective=0.000219658, moves_in_pass=51, total_moves=608
+  pass 5: objective=0.000210163, moves_in_pass=38, total_moves=646
+  pass 6: objective=0.000201367, moves_in_pass=30, total_moves=676
+  pass 7: objective=0.000195943, moves_in_pass=19, total_moves=695
+  pass 8: objective=0.000195667, moves_in_pass=5, total_moves=700
+  pass 9: objective=0.000195621, moves_in_pass=1, total_moves=701
+  pass 10: objective=0.000195621, moves_in_pass=0, total_moves=701
+restart 7/20 (random) done: objective=0.000195621, moves=701, passes=10
+restart 8/20 (random): initial objective=0.00121501
+  pass 1: objective=0.000331723, moves_in_pass=345, total_moves=345
+  pass 2: objective=0.000240891, moves_in_pass=139, total_moves=484
+  pass 3: objective=0.000218414, moves_in_pass=78, total_moves=562
+  pass 4: objective=0.000206282, moves_in_pass=39, total_moves=601
+  pass 5: objective=0.00020092, moves_in_pass=29, total_moves=630
+  pass 6: objective=0.000195516, moves_in_pass=13, total_moves=643
+  pass 7: objective=0.000191145, moves_in_pass=14, total_moves=657
+  pass 8: objective=0.000188448, moves_in_pass=18, total_moves=675
+  pass 9: objective=0.000186601, moves_in_pass=8, total_moves=683
+  pass 10: objective=0.000185284, moves_in_pass=9, total_moves=692
+  pass 11: objective=0.000184766, moves_in_pass=11, total_moves=703
+  pass 12: objective=0.000184299, moves_in_pass=6, total_moves=709
+  pass 13: objective=0.000183642, moves_in_pass=6, total_moves=715
+  pass 14: objective=0.000183494, moves_in_pass=2, total_moves=717
+  pass 15: objective=0.000183494, moves_in_pass=0, total_moves=717
+restart 8/20 (random) done: objective=0.000183494, moves=717, passes=15
+restart 9/20 (random): initial objective=0.00125144
+  pass 1: objective=0.000389991, moves_in_pass=339, total_moves=339
+  pass 2: objective=0.000262805, moves_in_pass=137, total_moves=476
+  pass 3: objective=0.000228163, moves_in_pass=80, total_moves=556
+  pass 4: objective=0.000216751, moves_in_pass=47, total_moves=603
+  pass 5: objective=0.000212479, moves_in_pass=23, total_moves=626
+  pass 6: objective=0.000209395, moves_in_pass=24, total_moves=650
+  pass 7: objective=0.000206986, moves_in_pass=16, total_moves=666
+  pass 8: objective=0.000204917, moves_in_pass=18, total_moves=684
+  pass 9: objective=0.000199718, moves_in_pass=26, total_moves=710
+  pass 10: objective=0.000194116, moves_in_pass=24, total_moves=734
+  pass 11: objective=0.000188229, moves_in_pass=24, total_moves=758
+  pass 12: objective=0.000181208, moves_in_pass=16, total_moves=774
+  pass 13: objective=0.00018001, moves_in_pass=6, total_moves=780
+  pass 14: objective=0.000179999, moves_in_pass=2, total_moves=782
+  pass 15: objective=0.000178672, moves_in_pass=14, total_moves=796
+  pass 16: objective=0.000177393, moves_in_pass=15, total_moves=811
+  pass 17: objective=0.000177278, moves_in_pass=3, total_moves=814
+  pass 18: objective=0.000177278, moves_in_pass=0, total_moves=814
+restart 9/20 (random) done: objective=0.000177278, moves=814, passes=18
+restart 10/20 (random): initial objective=0.00126301
+  pass 1: objective=0.00039766, moves_in_pass=344, total_moves=344
+  pass 2: objective=0.000277522, moves_in_pass=146, total_moves=490
+  pass 3: objective=0.000251727, moves_in_pass=76, total_moves=566
+  pass 4: objective=0.000242666, moves_in_pass=37, total_moves=603
+  pass 5: objective=0.000231332, moves_in_pass=39, total_moves=642
+  pass 6: objective=0.000227161, moves_in_pass=25, total_moves=667
+  pass 7: objective=0.000222579, moves_in_pass=33, total_moves=700
+  pass 8: objective=0.000220634, moves_in_pass=18, total_moves=718
+  pass 9: objective=0.000216289, moves_in_pass=30, total_moves=748
+  pass 10: objective=0.000210624, moves_in_pass=36, total_moves=784
+  pass 11: objective=0.000200733, moves_in_pass=33, total_moves=817
+  pass 12: objective=0.000195882, moves_in_pass=18, total_moves=835
+  pass 13: objective=0.000190639, moves_in_pass=12, total_moves=847
+  pass 14: objective=0.000189945, moves_in_pass=8, total_moves=855
+  pass 15: objective=0.000189945, moves_in_pass=0, total_moves=855
+restart 10/20 (random) done: objective=0.000189945, moves=855, passes=15
+restart 11/20 (random): initial objective=0.0012477
+  pass 1: objective=0.00034508, moves_in_pass=344, total_moves=344
+  pass 2: objective=0.000271528, moves_in_pass=128, total_moves=472
+  pass 3: objective=0.000253347, moves_in_pass=68, total_moves=540
+  pass 4: objective=0.000244523, moves_in_pass=45, total_moves=585
+  pass 5: objective=0.00023787, moves_in_pass=29, total_moves=614
+  pass 6: objective=0.000231253, moves_in_pass=32, total_moves=646
+  pass 7: objective=0.000230567, moves_in_pass=14, total_moves=660
+  pass 8: objective=0.000227575, moves_in_pass=20, total_moves=680
+  pass 9: objective=0.000222448, moves_in_pass=23, total_moves=703
+  pass 10: objective=0.000218886, moves_in_pass=21, total_moves=724
+  pass 11: objective=0.000214364, moves_in_pass=23, total_moves=747
+  pass 12: objective=0.000208958, moves_in_pass=18, total_moves=765
+  pass 13: objective=0.000206517, moves_in_pass=11, total_moves=776
+  pass 14: objective=0.00020447, moves_in_pass=15, total_moves=791
+  pass 15: objective=0.000203382, moves_in_pass=12, total_moves=803
+  pass 16: objective=0.000200109, moves_in_pass=17, total_moves=820
+  pass 17: objective=0.000199707, moves_in_pass=4, total_moves=824
+  pass 18: objective=0.000199134, moves_in_pass=8, total_moves=832
+  pass 19: objective=0.000198622, moves_in_pass=4, total_moves=836
+  pass 20: objective=0.000198586, moves_in_pass=4, total_moves=840
+  pass 21: objective=0.000198503, moves_in_pass=4, total_moves=844
+  pass 22: objective=0.000198503, moves_in_pass=0, total_moves=844
+restart 11/20 (random) done: objective=0.000198503, moves=844, passes=22
+restart 12/20 (random): initial objective=0.00125813
+  pass 1: objective=0.000391261, moves_in_pass=339, total_moves=339
+  pass 2: objective=0.000276849, moves_in_pass=148, total_moves=487
+  pass 3: objective=0.000248408, moves_in_pass=76, total_moves=563
+  pass 4: objective=0.000231, moves_in_pass=50, total_moves=613
+  pass 5: objective=0.000226959, moves_in_pass=24, total_moves=637
+  pass 6: objective=0.000222815, moves_in_pass=26, total_moves=663
+  pass 7: objective=0.000218095, moves_in_pass=28, total_moves=691
+  pass 8: objective=0.000213838, moves_in_pass=27, total_moves=718
+  pass 9: objective=0.000207638, moves_in_pass=27, total_moves=745
+  pass 10: objective=0.000201203, moves_in_pass=30, total_moves=775
+  pass 11: objective=0.000194471, moves_in_pass=22, total_moves=797
+  pass 12: objective=0.000187117, moves_in_pass=30, total_moves=827
+  pass 13: objective=0.000181438, moves_in_pass=21, total_moves=848
+  pass 14: objective=0.000180281, moves_in_pass=12, total_moves=860
+  pass 15: objective=0.000179537, moves_in_pass=12, total_moves=872
+  pass 16: objective=0.00017929, moves_in_pass=5, total_moves=877
+  pass 17: objective=0.000179281, moves_in_pass=1, total_moves=878
+  pass 18: objective=0.000179281, moves_in_pass=0, total_moves=878
+restart 12/20 (random) done: objective=0.000179281, moves=878, passes=18
+restart 13/20 (random): initial objective=0.00125545
+  pass 1: objective=0.000365567, moves_in_pass=338, total_moves=338
+  pass 2: objective=0.000275843, moves_in_pass=143, total_moves=481
+  pass 3: objective=0.00024894, moves_in_pass=69, total_moves=550
+  pass 4: objective=0.000242012, moves_in_pass=46, total_moves=596
+  pass 5: objective=0.000237472, moves_in_pass=23, total_moves=619
+  pass 6: objective=0.000233759, moves_in_pass=24, total_moves=643
+  pass 7: objective=0.000228137, moves_in_pass=23, total_moves=666
+  pass 8: objective=0.000221839, moves_in_pass=31, total_moves=697
+  pass 9: objective=0.000212756, moves_in_pass=29, total_moves=726
+  pass 10: objective=0.000210157, moves_in_pass=15, total_moves=741
+  pass 11: objective=0.000208435, moves_in_pass=11, total_moves=752
+  pass 12: objective=0.000207302, moves_in_pass=9, total_moves=761
+  pass 13: objective=0.000207122, moves_in_pass=5, total_moves=766
+  pass 14: objective=0.000206956, moves_in_pass=2, total_moves=768
+  pass 15: objective=0.000206956, moves_in_pass=0, total_moves=768
+restart 13/20 (random) done: objective=0.000206956, moves=768, passes=15
+restart 14/20 (random): initial objective=0.00124141
+  pass 1: objective=0.000374228, moves_in_pass=344, total_moves=344
+  pass 2: objective=0.000266554, moves_in_pass=154, total_moves=498
+  pass 3: objective=0.000243384, moves_in_pass=71, total_moves=569
+  pass 4: objective=0.000233729, moves_in_pass=44, total_moves=613
+  pass 5: objective=0.000227381, moves_in_pass=32, total_moves=645
+  pass 6: objective=0.000215778, moves_in_pass=47, total_moves=692
+  pass 7: objective=0.000202464, moves_in_pass=51, total_moves=743
+  pass 8: objective=0.000190272, moves_in_pass=39, total_moves=782
+  pass 9: objective=0.000188114, moves_in_pass=19, total_moves=801
+  pass 10: objective=0.000187757, moves_in_pass=11, total_moves=812
+  pass 11: objective=0.000187416, moves_in_pass=8, total_moves=820
+  pass 12: objective=0.000187211, moves_in_pass=4, total_moves=824
+  pass 13: objective=0.000187194, moves_in_pass=1, total_moves=825
+  pass 14: objective=0.000187194, moves_in_pass=0, total_moves=825
+restart 14/20 (random) done: objective=0.000187194, moves=825, passes=14
+restart 15/20 (random): initial objective=0.00122654
+  pass 1: objective=0.000350304, moves_in_pass=343, total_moves=343
+  pass 2: objective=0.000246048, moves_in_pass=151, total_moves=494
+  pass 3: objective=0.000230755, moves_in_pass=60, total_moves=554
+  pass 4: objective=0.000223497, moves_in_pass=38, total_moves=592
+  pass 5: objective=0.000218287, moves_in_pass=25, total_moves=617
+  pass 6: objective=0.000213398, moves_in_pass=18, total_moves=635
+  pass 7: objective=0.000213305, moves_in_pass=2, total_moves=637
+  pass 8: objective=0.000213305, moves_in_pass=0, total_moves=637
+restart 15/20 (random) done: objective=0.000213305, moves=637, passes=8
+restart 16/20 (random): initial objective=0.00121368
+  pass 1: objective=0.000361101, moves_in_pass=338, total_moves=338
+  pass 2: objective=0.000273493, moves_in_pass=141, total_moves=479
+  pass 3: objective=0.000247713, moves_in_pass=69, total_moves=548
+  pass 4: objective=0.000234861, moves_in_pass=50, total_moves=598
+  pass 5: objective=0.00022568, moves_in_pass=36, total_moves=634
+  pass 6: objective=0.000213948, moves_in_pass=51, total_moves=685
+  pass 7: objective=0.000206475, moves_in_pass=40, total_moves=725
+  pass 8: objective=0.000195238, moves_in_pass=38, total_moves=763
+  pass 9: objective=0.000189513, moves_in_pass=19, total_moves=782
+  pass 10: objective=0.000188923, moves_in_pass=8, total_moves=790
+  pass 11: objective=0.000187559, moves_in_pass=11, total_moves=801
+  pass 12: objective=0.000186949, moves_in_pass=11, total_moves=812
+  pass 13: objective=0.000186347, moves_in_pass=8, total_moves=820
+  pass 14: objective=0.000186103, moves_in_pass=8, total_moves=828
+  pass 15: objective=0.000185895, moves_in_pass=4, total_moves=832
+  pass 16: objective=0.000185895, moves_in_pass=0, total_moves=832
+restart 16/20 (random) done: objective=0.000185895, moves=832, passes=16
+restart 17/20 (random): initial objective=0.0012265
+  pass 1: objective=0.000363284, moves_in_pass=338, total_moves=338
+  pass 2: objective=0.000265999, moves_in_pass=130, total_moves=468
+  pass 3: objective=0.00024408, moves_in_pass=68, total_moves=536
+  pass 4: objective=0.00023017, moves_in_pass=46, total_moves=582
+  pass 5: objective=0.000227002, moves_in_pass=22, total_moves=604
+  pass 6: objective=0.000223043, moves_in_pass=18, total_moves=622
+  pass 7: objective=0.000220066, moves_in_pass=21, total_moves=643
+  pass 8: objective=0.00021597, moves_in_pass=19, total_moves=662
+  pass 9: objective=0.000211854, moves_in_pass=24, total_moves=686
+  pass 10: objective=0.000209202, moves_in_pass=15, total_moves=701
+  pass 11: objective=0.000203581, moves_in_pass=23, total_moves=724
+  pass 12: objective=0.00019613, moves_in_pass=19, total_moves=743
+  pass 13: objective=0.000194554, moves_in_pass=13, total_moves=756
+  pass 14: objective=0.000194191, moves_in_pass=4, total_moves=760
+  pass 15: objective=0.000193976, moves_in_pass=1, total_moves=761
+  pass 16: objective=0.000193976, moves_in_pass=0, total_moves=761
+restart 17/20 (random) done: objective=0.000193976, moves=761, passes=16
+restart 18/20 (random): initial objective=0.00120951
+  pass 1: objective=0.000389454, moves_in_pass=334, total_moves=334
+  pass 2: objective=0.000262401, moves_in_pass=155, total_moves=489
+  pass 3: objective=0.000237211, moves_in_pass=80, total_moves=569
+  pass 4: objective=0.000227896, moves_in_pass=49, total_moves=618
+  pass 5: objective=0.000223627, moves_in_pass=28, total_moves=646
+  pass 6: objective=0.000217788, moves_in_pass=27, total_moves=673
+  pass 7: objective=0.000211473, moves_in_pass=37, total_moves=710
+  pass 8: objective=0.000203417, moves_in_pass=33, total_moves=743
+  pass 9: objective=0.000196468, moves_in_pass=21, total_moves=764
+  pass 10: objective=0.000195183, moves_in_pass=11, total_moves=775
+  pass 11: objective=0.000193828, moves_in_pass=11, total_moves=786
+  pass 12: objective=0.000192883, moves_in_pass=10, total_moves=796
+  pass 13: objective=0.000191856, moves_in_pass=12, total_moves=808
+  pass 14: objective=0.000190888, moves_in_pass=9, total_moves=817
+  pass 15: objective=0.000190414, moves_in_pass=8, total_moves=825
+  pass 16: objective=0.000190414, moves_in_pass=0, total_moves=825
+restart 18/20 (random) done: objective=0.000190414, moves=825, passes=16
+restart 19/20 (random): initial objective=0.00122042
+  pass 1: objective=0.000371248, moves_in_pass=336, total_moves=336
+  pass 2: objective=0.000274012, moves_in_pass=148, total_moves=484
+  pass 3: objective=0.000237435, moves_in_pass=82, total_moves=566
+  pass 4: objective=0.000226062, moves_in_pass=38, total_moves=604
+  pass 5: objective=0.000220334, moves_in_pass=35, total_moves=639
+  pass 6: objective=0.000211897, moves_in_pass=38, total_moves=677
+  pass 7: objective=0.000201972, moves_in_pass=36, total_moves=713
+  pass 8: objective=0.000195467, moves_in_pass=26, total_moves=739
+  pass 9: objective=0.000195206, moves_in_pass=6, total_moves=745
+  pass 10: objective=0.000194125, moves_in_pass=10, total_moves=755
+  pass 11: objective=0.000192854, moves_in_pass=12, total_moves=767
+  pass 12: objective=0.000191209, moves_in_pass=11, total_moves=778
+  pass 13: objective=0.000189385, moves_in_pass=11, total_moves=789
+  pass 14: objective=0.00018926, moves_in_pass=2, total_moves=791
+  pass 15: objective=0.00018926, moves_in_pass=0, total_moves=791
+restart 19/20 (random) done: objective=0.00018926, moves=791, passes=15
+restart 20/20 (random): initial objective=0.00125077
+  pass 1: objective=0.000402664, moves_in_pass=338, total_moves=338
+  pass 2: objective=0.000289449, moves_in_pass=158, total_moves=496
+  pass 3: objective=0.000258938, moves_in_pass=83, total_moves=579
+  pass 4: objective=0.000251597, moves_in_pass=40, total_moves=619
+  pass 5: objective=0.000247941, moves_in_pass=23, total_moves=642
+  pass 6: objective=0.000246896, moves_in_pass=8, total_moves=650
+  pass 7: objective=0.000246318, moves_in_pass=6, total_moves=656
+  pass 8: objective=0.000244348, moves_in_pass=14, total_moves=670
+  pass 9: objective=0.000240403, moves_in_pass=18, total_moves=688
+  pass 10: objective=0.000236845, moves_in_pass=19, total_moves=707
+  pass 11: objective=0.000232572, moves_in_pass=21, total_moves=728
+  pass 12: objective=0.000223042, moves_in_pass=33, total_moves=761
+  pass 13: objective=0.000213356, moves_in_pass=35, total_moves=796
+  pass 14: objective=0.00020878, moves_in_pass=28, total_moves=824
+  pass 15: objective=0.000207529, moves_in_pass=15, total_moves=839
+  pass 16: objective=0.000205587, moves_in_pass=22, total_moves=861
+  pass 17: objective=0.000204557, moves_in_pass=13, total_moves=874
+  pass 18: objective=0.000203863, moves_in_pass=9, total_moves=883
+  pass 19: objective=0.000203819, moves_in_pass=2, total_moves=885
+  pass 20: objective=0.000202453, moves_in_pass=4, total_moves=889
+  pass 21: objective=0.00020028, moves_in_pass=11, total_moves=900
+  pass 22: objective=0.000199227, moves_in_pass=6, total_moves=906
+  pass 23: objective=0.000197628, moves_in_pass=5, total_moves=911
+  pass 24: objective=0.000197279, moves_in_pass=1, total_moves=912
+  pass 25: objective=0.000197279, moves_in_pass=0, total_moves=912
+restart 20/20 (random) done: objective=0.000197279, moves=912, passes=25
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Gurobi: solver params — AggFill=1, BarConvTol=1e-05, BarHomogeneous=1, Crossover=0, Method=2, Presolve=2
+VRES capacity variables: 81 of 114 (omitted when max cap=0: 33); UBs from input min=0.0000 GW, max=84.7160 GW.
+DC transmission cap UB: 100.000000 GW (fixed artificial bound).
+H2 pipeline cap UB: 100.000000 GW (fixed artificial bound).
+Li-ion cap UB: 200.0 GWh per region (fixed artificial bound).
+H2 cavern: 10 regions with storage vars; when salt CSV is loaded, UB [GWh] = min(200000.0, salt input per region). Effective min=200000.0000, max=200000.0000.
+H2 conversion caps: electrolyzer <= 200.0 GW, CCGT <= 200.0 GW per region.
+Gurobi: optimizing (solver progress below)...
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 389669 rows, 196755 columns and 1910679 nonzeros
+Model fingerprint: 0x401f73bf
+Coefficient statistics:
+  Matrix range     [2e-05, 2e+01]
+  Objective range  [2e-05, 1e+00]
+  Bounds range     [5e-03, 2e+05]
+  RHS range        [4e-01, 1e+01]
+Presolve removed 12703 rows and 10422 columns
+Presolve time: 4.32s
+Presolved: 376966 rows, 186333 columns, 1901656 nonzeros
+Elapsed ordering time = 10s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Ordering time: 107.09s
+
+Barrier statistics:
+ Dense cols : 377
+ AA' NZ     : 5.153e+06
+ Factor NZ  : 1.431e+08 (roughly 1.4 GB of memory)
+ Factor Ops : 7.285e+11 (roughly 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.79517929e+05 -1.39364250e+08  2.60e+06 2.65e-01  1.21e+06   125s
+   1   2.31178028e+05 -8.59685172e+07  2.32e+06 3.31e+00  8.45e+05   127s
+   2   1.82980095e+05 -5.02770281e+07  1.85e+06 1.37e+00  6.14e+05   130s
+   3   9.02150076e+04 -3.05784388e+07  8.90e+05 4.47e-01  2.99e+05   132s
+   4   2.00997200e+04 -1.50220595e+07  3.17e+05 2.42e-01  5.27e+04   136s
+   5   7.68947175e+03 -6.56874105e+06  1.45e+05 1.07e-01  1.47e+04   140s
+   6   2.66880826e+03 -2.45181293e+06  5.56e+04 3.84e-02  2.99e+03   144s
+   7   2.10135638e+03 -1.07827419e+06  3.27e+04 1.70e-02  1.17e+03   149s
+   8   1.72597760e+03 -2.65820299e+05  1.07e+04 4.93e-03  2.65e+02   171s
+   9   1.56375329e+03 -8.10350942e+04  2.57e+03 6.25e-03  7.30e+01   193s
+  10   1.44244230e+03 -2.10108762e+04  4.69e+02 6.06e-03  1.86e+01   218s
+  11   9.15005191e+02 -6.57388255e+03  3.37e+01 2.24e-02  5.90e+00   243s
+  12   4.43341450e+02 -3.77524237e+03  2.89e+00 1.34e-02  3.29e+00   268s
+  13   4.27541396e+02 -3.74520458e+03  2.77e+00 1.30e-02  3.26e+00   304s
+  14   3.91177419e+02 -1.49411976e+03  1.97e+00 5.58e-03  1.47e+00   336s
+  15   3.55491704e+02 -1.19238351e+03  1.72e+00 4.53e-03  1.20e+00   363s
+  16   3.62008875e+02 -1.09869895e+03  1.70e+00 4.21e-03  1.14e+00   393s
+  17   3.50926452e+02 -9.66251786e+02  1.53e+00 3.78e-03  1.02e+00   428s
+  18   2.40175091e+02 -4.64963222e+02  5.18e-01 2.17e-03  5.45e-01   470s
+  19   2.11350007e+02 -4.24799213e+02  3.18e-01 2.03e-03  4.91e-01   512s
+  20   2.09250311e+02 -3.60570302e+02  3.03e-01 1.81e-03  4.40e-01   553s
+  21   1.95719244e+02 -2.63066840e+02  2.31e-01 1.44e-03  3.54e-01   595s
+  22   1.92132695e+02 -1.67552931e+02  2.16e-01 1.04e-03  2.77e-01   637s
+  23   1.54338751e+02 -6.24691097e+01  1.06e-01 5.98e-04  1.66e-01   680s
+  24   1.47191829e+02 -1.17262162e+01  9.39e-02 3.88e-04  1.22e-01   721s
+  25   1.39979018e+02  2.24047567e+01  8.13e-02 2.40e-04  8.99e-02   751s
+  26   1.29916622e+02  2.85656763e+01  6.70e-02 2.15e-04  7.75e-02   783s
+  27   1.24822078e+02  3.21060036e+01  5.98e-02 2.01e-04  7.09e-02   811s
+  28   1.15888167e+02  5.66087431e+01  4.77e-02 8.79e-05  4.52e-02   842s
+  29   1.02678123e+02  6.64840410e+01  2.99e-02 5.16e-05  2.76e-02   872s
+  30   9.97098793e+01  6.96922841e+01  2.59e-02 3.94e-05  2.29e-02   903s
+  31   9.33448757e+01  7.46607803e+01  1.75e-02 2.05e-05  1.42e-02   934s
+  32   8.88865156e+01  7.72656805e+01  1.11e-02 1.21e-05  8.84e-03   963s
+  33   8.80793907e+01  7.79731067e+01  9.92e-03 1.00e-05  7.69e-03   990s
+  34   8.61350956e+01  7.87061952e+01  7.03e-03 7.85e-06  5.65e-03  1017s
+  35   8.49171786e+01  7.91923474e+01  5.16e-03 6.53e-06  4.36e-03  1044s
+  36   8.39154349e+01  8.00697226e+01  3.55e-03 4.24e-06  2.93e-03  1074s
+  37   8.30779077e+01  8.03768603e+01  2.14e-03 3.48e-06  2.05e-03  1105s
+  38   8.26228919e+01  8.09872304e+01  1.27e-03 2.12e-06  1.24e-03  1136s
+  39   8.24496549e+01  8.11378400e+01  9.41e-04 1.80e-06  9.98e-04  1168s
+  40   8.24042908e+01  8.13916734e+01  8.50e-04 1.24e-06  7.71e-04  1197s
+  41   8.22560244e+01  8.16539289e+01  5.48e-04 6.94e-07  4.59e-04  1228s
+  42   8.21858386e+01  8.16990528e+01  4.02e-04 6.02e-07  3.71e-04  1259s
+  43   8.21618066e+01  8.17798617e+01  3.50e-04 4.39e-07  2.92e-04  1290s
+  44   8.21172274e+01  8.18497407e+01  2.56e-04 2.98e-07  2.05e-04  1321s
+  45   8.20953384e+01  8.18918129e+01  2.09e-04 2.12e-07  1.56e-04  1350s
+  46   8.20600552e+01  8.19275009e+01  1.32e-04 1.43e-07  1.03e-04  1381s
+  47   8.20448309e+01  8.19471616e+01  9.85e-05 1.04e-07  7.62e-05  1415s
+  48   8.20281974e+01  8.19515331e+01  6.20e-05 9.58e-08  6.04e-05  1446s
+  49   8.20258706e+01  8.19715561e+01  5.68e-05 5.66e-08  4.31e-05  1479s
+  50   8.20167755e+01  8.19829118e+01  3.63e-05 4.31e-08  2.75e-05  1512s
+  51   8.20123377e+01  8.19843340e+01  2.66e-05 4.21e-08  2.30e-05  1544s
+  52   8.20084930e+01  8.19912492e+01  1.80e-05 3.60e-08  1.46e-05  1576s
+  53   8.20063547e+01  8.19927692e+01  1.33e-05 3.16e-08  1.16e-05  1612s
+  54   8.20055162e+01  8.19935840e+01  1.15e-05 2.95e-08  1.03e-05  1647s
+  55   8.20040192e+01  8.19963706e+01  8.31e-06 2.02e-08  6.66e-06  1687s
+  56   8.20031231e+01  8.19973437e+01  6.41e-06 1.55e-08  5.05e-06  1728s
+  57   8.20025393e+01  8.19983617e+01  5.20e-06 1.08e-08  3.62e-06  1770s
+  58   8.20019216e+01  8.19989678e+01  3.90e-06 7.58e-09  2.55e-06  1817s
+  59   8.20016123e+01  8.19990090e+01  3.24e-06 7.40e-09  2.28e-06  1859s
+  60   8.20010623e+01  8.19994687e+01  2.04e-06 4.81e-09  1.40e-06  1903s
+  61   8.20007133e+01  8.19995983e+01  6.61e-06 4.38e-09  1.01e-06  1944s
+  62   8.20006060e+01  8.19997001e+01  8.21e-06 4.14e-09  8.24e-07  1983s
+  63   8.20005189e+01  8.19998532e+01  1.03e-05 3.37e-09  6.00e-07  2021s
+  64   8.20004186e+01  8.19999938e+01  1.18e-05 2.28e-09  3.81e-07  2060s
+  65   8.20003343e+01  8.20000447e+01  5.63e-06 1.62e-09  2.63e-07  2098s
+  66   8.20002956e+01  8.20000493e+01  1.46e-05 1.55e-09  2.28e-07  2132s
+  67   8.20002502e+01  8.20001024e+01  1.24e-05 1.94e-09  1.36e-07  2166s
+  68   8.20002369e+01  8.20001134e+01  1.30e-05 1.96e-09  1.13e-07  2201s
+
+Barrier solved model in 68 iterations and 2200.76 seconds (175.60 work units)
+Optimal objective 8.20002369e+01
+
+Gurobi: finished. Status=2  Obj=82.00023690772709
+{
+  "task_id": 201,
+  "prefix": "reg_K30_year2018_none_mean_LS_lolp_task201",
+  "run_record": "/home/otr70680/Results/part_mean_fullcap/reg_K30_year2018_none_mean_LS_lolp_task201/run_record.json",
+  "tsa": true,
+  "solver_mode": "mean",
+  "typical_period_ids": null,
+  "n_original_periods": 365,
+  "status": 2,
+  "TAC": 82.00023690772709,
+  "timing_s": {
+    "read_in": 0.19117569201625884,
+    "local_search": 28683.05775533407,
+    "representation": 28683.05775533407,
+    "gurobi_wall": 2208.8434377990197,
+    "gurobi_build": 6.526517160004005,
+    "gurobi_optimize": 2202.0028700720286,
+    "total": 30892.09265260899
+  }
+}
+DONE aggregation task_id=201 -> /home/otr70680/Results/part_mean_fullcap

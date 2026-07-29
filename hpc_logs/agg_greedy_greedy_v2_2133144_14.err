@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/rwthfs/rz/cluster/home/otr70680/main.py", line 228, in <module>
+    main()
+  File "/rwthfs/rz/cluster/home/otr70680/main.py", line 224, in main
+    _run_aggregation()
+  File "/rwthfs/rz/cluster/home/otr70680/main.py", line 39, in _run_aggregation
+    result = run_aggregation_from_csv(args.config, args.task_id)
+  File "/rwthfs/rz/cluster/home/otr70680/aggregation_main.py", line 354, in run_aggregation_from_csv
+    result = run_aggregation(cfg)
+  File "/rwthfs/rz/cluster/home/otr70680/aggregation_main.py", line 342, in run_aggregation
+    result = _run_tsa(cfg, hourly_df, capacities, regions, root, timing_s)
+  File "/rwthfs/rz/cluster/home/otr70680/aggregation_main.py", line 256, in _run_tsa
+    solution = _solve_aggregated( # solve aggregated ESOM wrt typicals and mapping
+  File "/rwthfs/rz/cluster/home/otr70680/aggregation_main.py", line 137, in _solve_aggregated
+    _, sol = build_and_solve_aggregated_medoid(
+  File "/rwthfs/rz/cluster/home/otr70680/solver/build_aggregated.py", line 699, in build_and_solve_aggregated_medoid
+    return build_and_solve_aggregated(
+  File "/rwthfs/rz/cluster/home/otr70680/solver/build_aggregated.py", line 251, in build_and_solve_aggregated
+    m = gp.Model("TSA_aggregated")
+  File "src/gurobipy/_model.pyx", line 146, in gurobipy._model.Model.__init__
+  File "src/gurobipy/gurobi.pxi", line 60, in gurobipy._core.gurobi._getdefaultenv
+  File "src/gurobipy/env.pxi", line 108, in gurobipy._core.Env.__init__
+gurobipy._exception.GurobiError: Unrecognized response (status 502, POST https://token.gurobi.com/api/v1/tokens, '<html>
+<head><title>502 Bad Gateway</title></head')

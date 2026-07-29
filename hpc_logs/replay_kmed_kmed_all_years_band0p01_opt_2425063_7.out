@@ -1,0 +1,128 @@
+Replay task 7: /home/otr70680/Results/kmed_kmed_all_years/reg_K30_year1987_kmeds_kmed_efficiency_metric_task159/run_record.json
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 39.04s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922276 rows, 1787465 columns and 9421908 nonzeros
+Model fingerprint: 0x8d078ddd
+Coefficient statistics:
+  Matrix range     [1e-03, 2e+01]
+  Objective range  [2e-05, 1e+00]
+  Bounds range     [7e-04, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 1355 rows and 48 columns (presolve time = 5s)...
+Presolve removed 1355 rows and 48 columns
+Presolve time: 7.40s
+Presolved: 2920921 rows, 1787417 columns, 9419198 nonzeros
+Elapsed ordering time = 24s
+Elapsed ordering time = 25s
+Elapsed ordering time = 30s
+Ordering time: 97.39s
+
+Barrier statistics:
+ Dense cols : 364
+ AA' NZ     : 1.169e+07
+ Factor NZ  : 1.068e+08 (roughly 3.0 GB of memory)
+ Factor Ops : 7.033e+10 (less than 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.51174763e+06 -1.66126534e+05  3.41e+06 5.41e-02  7.88e+05   141s
+   1   1.54222464e+06 -4.89165002e+05  3.32e+06 4.29e+00  7.31e+05   177s
+   2   1.53831943e+06 -2.35330124e+06  2.96e+06 3.36e+00  6.04e+05   226s
+   3   1.55572299e+06 -4.72273865e+06  2.00e+06 2.37e+00  4.67e+05   289s
+   4   4.19763336e+05 -9.72452930e+05  5.19e+05 5.00e-01  2.73e+04   349s
+   5   1.27753542e+05 -4.70382375e+05  1.52e+05 2.51e-01  3.88e+03   422s
+   6   5.19121466e+04 -2.06077931e+05  7.09e+04 9.64e-01  9.37e+02   511s
+   7   1.47249831e+04 -3.57501723e+04  1.82e+04 3.24e-01  9.50e+01   600s
+   8   4.94290311e+03 -1.42755815e+04  5.92e+03 2.60e+00  1.99e+01   673s
+   9   2.21657209e+03 -6.76399875e+03  2.56e+03 6.01e-01  6.49e+00   761s
+  10   9.76851929e+02 -2.64244655e+03  1.05e+03 9.21e+00  2.04e+00   835s
+  11   6.24517853e+02 -1.84331033e+03  6.22e+02 2.69e+00  1.16e+00   893s
+  12   2.78806263e+02 -1.39285837e+03  2.01e+02 1.21e+00  4.83e-01   938s
+  13   1.90245723e+02 -9.25493596e+02  9.35e+01 8.15e-01  2.63e-01  1000s
+  14   1.70908363e+02 -7.36234064e+02  6.97e+01 6.57e-01  2.03e-01  1060s
+  15   1.61716571e+02 -6.26948721e+02  5.84e+01 5.71e-01  1.72e-01  1154s
+  16   1.48001074e+02 -4.59130198e+02  4.17e+01 4.39e-01  1.28e-01  1229s
+  17   1.37125221e+02 -3.54458464e+02  2.85e+01 3.56e-01  9.92e-02  1319s
+  18   1.29035196e+02 -1.76404675e+02  1.87e+01 2.18e-01  6.03e-02  1410s
+  19   1.25155737e+02 -5.69461243e+01  1.41e+01 1.26e-01  3.59e-02  1500s
+  20   1.24320385e+02 -6.30739286e+00  1.30e+01 8.70e-02  2.64e-02  1590s
+  21   1.23504458e+02  2.40206367e+01  1.15e+01 6.47e-02  2.02e-02  1681s
+  22   1.20325621e+02  5.47590120e+01  7.59e+00 4.21e-02  1.29e-02  1771s
+  23   1.19251257e+02  6.48071437e+01  6.52e+00 3.46e-02  1.05e-02  1861s
+  24   1.18332312e+02  8.25107180e+01  5.71e+00 2.09e-02  6.70e-03  1937s
+  25   1.17143216e+02  8.90054437e+01  4.88e+00 1.58e-02  5.17e-03  2029s
+  26   1.14699461e+02  9.63206552e+01  3.74e+00 9.36e-03  3.39e-03  2120s
+  27   1.13827646e+02  1.00205539e+02  2.98e+00 6.46e-03  2.89e-03  2196s
+  28   1.15412211e+02  1.02486047e+02  2.87e+00 5.12e-03  3.24e-03  2271s
+  29   1.17233438e+02  1.04838906e+02  2.74e+00 4.11e-03  3.99e-03  2348s
+  30   1.18733692e+02  1.08988875e+02  2.68e+00 1.87e-03  6.56e-03  2438s
+  31   1.18961223e+02  1.09689229e+02  2.64e+00 5.88e-06  1.05e-02  2529s
+  32   1.19228948e+02  1.10234970e+02  2.62e+00 5.87e-06  1.19e-02  2604s
+  33   1.19472313e+02  1.76191893e+05  2.62e+00 4.02e-04  5.51e+03  2666s
+  34*  1.19521804e+02  9.37343094e+05  4.66e-01 3.40e+00  1.26e+01  2713s
+  35*  1.19646539e+02  1.01650829e+06  9.98e-02 1.14e-02  6.99e-01  2769s
+  36*  1.19541475e+02  7.68383723e+12  3.11e-06 2.05e+00  4.68e-04  2827s
+  37*  1.19383160e+02  2.71542349e+13  1.18e-06 8.51e+00  9.15e-04  2884s
+  38*  1.19107883e+02  4.99661791e+13  1.51e-06 1.32e+02  2.35e-04  2940s
+  39*  1.18876097e+02  8.18232868e+13  1.10e-06 6.51e+01  3.87e-05  2997s
+  40*  1.18819238e+02  1.36951845e+14  9.27e-07 2.05e+01  2.60e-05  3054s
+  41*  1.18731027e+02  2.84642672e+14  7.23e-07 4.38e+01  1.57e-05  3111s
+  42*  1.18666179e+02  4.43759973e+14  5.93e-07 3.74e+00  1.12e-05  3167s
+  43*  1.18544001e+02  7.10577783e+14  3.53e-07 2.24e+01  3.95e-06  3224s
+  44*  1.18368515e+02  3.40782548e+15  1.78e-07 5.23e+01  1.32e-06  3281s
+  45*  1.18275054e+02  8.77391064e+15  8.37e-08 1.91e+01  4.96e-07  3337s
+  46*  1.18218323e+02  7.30163442e+15  6.20e-08 2.63e+02  1.98e-07  3421s
+  47*  1.18194054e+02  2.73090942e+16  2.72e-08 1.76e+02  8.93e-08  3478s
+  48*  1.18180939e+02  1.42831375e+17  9.42e-09 6.92e+02  4.62e-08  3536s
+  49*  1.18178700e+02  3.10362429e+18  2.44e-09 8.01e+03  7.49e-08  3594s
+  50*  1.18177585e+02  7.08926901e+20  4.16e-11 9.36e+03  1.19e-08  3661s
+  51*  1.18177581e+02  2.13528009e+25  4.27e-16 1.42e+04  1.27e-13  3720s
+
+Barrier performed 51 iterations in 3719.59 seconds (127.08 work units)
+Sub-optimal termination - objective 1.19228948e+02
+
+{
+  "band_epsilon": 0.01,
+  "feasibility_only": false,
+  "run_record_path": "/rwthfs/rz/cluster/home/otr70680/Results/kmed_kmed_all_years/reg_K30_year1987_kmeds_kmed_efficiency_metric_task159/run_record.json",
+  "prefix": "reg_K30_year1987_kmeds_kmed_efficiency_metric_task159",
+  "source_task_id": 159,
+  "year": 1987,
+  "tsa": true,
+  "solver_mode": "medoid",
+  "metric_name": "efficiency_metric",
+  "source_tac": 101.6249235273771,
+  "status": 13,
+  "replay_tac": 119.22894816631783,
+  "runtime_s": 3719.979339122772,
+  "model_build_time_s": 39.04141872492619,
+  "feasible": false,
+  "summary_csv": "/home/otr70680/Results/kmed_kmed_all_years/replay_summary_band0p01_opt.csv"
+}
+DONE replay task_id=7 -> /home/otr70680/Results/kmed_kmed_all_years/replay_summary_band0p01_opt.csv

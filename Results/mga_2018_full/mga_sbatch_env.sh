@@ -1,0 +1,9 @@
+export PROJECT_ROOT=/home/otr70680
+export OPTIMAL_TAC=99.87
+export EPSILON_VALUES=0\,0.01\,0.02\,0.03\,0.04\,0.05
+export MGA_OBJECTIVES=total_vres_capacity_installed\,total_pv_installed\,total_onshore_wind_installed\,total_offshore_wind_installed\,total_liion_capacity_installed\,total_salt_cavern_storage_installed\,total_link_capacity_installed
+export MGA_DIRECTIONS=min\,max
+export YEAR=2018
+export USE_FULL_REGIONS=true
+export USE_FULL_NEIGHBOURS=false
+export OUT_CSV=/home/otr70680/Results/mga_2018_full/mga_summary.csv

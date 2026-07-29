@@ -1,0 +1,141 @@
+MGA task 62/84: epsilon=0.04, objective=total_offshore_wind_installed, direction=min
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 31.57s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922278 rows, 1787465 columns and 9422718 nonzeros
+Model fingerprint: 0x0c508f44
+Coefficient statistics:
+  Matrix range     [2e-05, 2e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [5e-03, 2e+05]
+  RHS range        [3e-01, 1e+02]
+Presolve removed 86 rows and 48 columns (presolve time = 5s)...
+Presolve removed 87 rows and 48 columns
+Presolve time: 6.09s
+Presolved: 2922191 rows, 1787418 columns, 9422170 nonzeros
+Elapsed ordering time = 29s
+Elapsed ordering time = 30s
+Elapsed ordering time = 35s
+Ordering time: 88.43s
+
+Barrier statistics:
+ Dense cols : 367
+ AA' NZ     : 1.151e+07
+ Factor NZ  : 1.068e+08 (roughly 3.0 GB of memory)
+ Factor Ops : 6.291e+10 (less than 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   8.31127990e+03 -1.41169600e+08  4.26e+06 0.00e+00  1.25e+04   125s
+   1   2.13041935e+03 -1.40007527e+08  4.20e+06 2.37e-02  1.21e+04   157s
+   2   1.38391250e+02 -1.38446017e+08  4.11e+06 2.22e-02  1.17e+04   199s
+   3   9.53913210e+01 -1.35567262e+08  3.94e+06 3.02e-02  1.10e+04   261s
+   4   7.32018663e+01 -1.25233746e+08  3.80e+06 3.09e-02  1.00e+04   317s
+   5   6.02737553e+01 -1.01900252e+08  3.58e+06 5.87e-02  8.06e+03   386s
+   6   4.34955590e+01 -5.74413868e+07  2.77e+06 3.49e-02  4.15e+03   469s
+   7   2.95986680e+01 -2.14853292e+07  2.02e+06 1.31e-02  1.33e+03   548s
+   8   5.27991990e+00 -4.23849358e+06  3.45e+05 2.58e-03  5.92e+01   625s
+   9   1.75970823e+00 -1.13180626e+06  1.30e+05 3.66e-03  9.51e+00   689s
+  10   3.67258479e-01 -2.41438868e+05  3.06e+04 2.64e-03  8.76e-01   765s
+  11   8.61602535e-02 -8.99598922e+04  7.26e+03 4.12e-04  1.64e-01   840s
+  12   2.35961050e-02 -2.78968779e+04  1.82e+03 3.76e-04  3.49e-02   903s
+  13   1.36719444e-02 -1.17370900e+04  7.28e+02 2.09e-04  1.31e-02   953s
+  14   1.24591225e-02 -8.39378351e+03  5.83e+02 1.20e-04  9.59e-03  1006s
+  15   1.13138456e-02 -6.56493495e+03  5.07e+02 4.31e-05  7.59e-03  1058s
+  16   1.05660747e-02 -5.04552019e+03  4.38e+02 2.47e-05  5.99e-03  1111s
+  17   1.02960741e-02 -4.74713849e+03  4.15e+02 2.33e-05  5.64e-03  1164s
+  18   1.01539315e-02 -4.36695377e+03  4.05e+02 2.15e-05  5.31e-03  1216s
+  19   9.66090189e-03 -3.76469606e+03  3.67e+02 1.85e-05  4.65e-03  1280s
+  20   9.46961330e-03 -3.13341134e+03  3.55e+02 1.55e-05  4.07e-03  1370s
+  21   8.99339499e-03 -2.35313836e+03  3.25e+02 1.17e-05  3.22e-03  1487s
+  22   8.37958751e-03 -2.12434002e+03  2.86e+02 1.06e-05  2.89e-03  1613s
+  23   8.13159044e-03 -1.21630114e+03  2.74e+02 9.32e-05  1.89e-03  1742s
+  24   7.57515312e-03 -1.19158246e+03  2.48e+02 9.17e-05  1.78e-03  1865s
+  25   7.08183665e-03 -8.49904616e+02  2.20e+02 6.57e-05  1.37e-03  2040s
+  26   6.41272627e-03 -6.79738127e+02  1.90e+02 5.26e-05  1.06e-03  2123s
+  27   6.10453286e-03 -3.86659111e+02  1.76e+02 3.00e-05  6.89e-04  2205s
+  28   5.66146431e-03 -3.72535331e+02  1.57e+02 2.89e-05  6.31e-04  2289s
+  29   5.61136495e-03 -3.31704286e+02  1.55e+02 2.57e-05  5.82e-04  2360s
+  30   5.43475711e-03 -2.85510747e+02  1.48e+02 2.21e-05  5.21e-04  2430s
+  31   5.37380979e-03 -2.34882415e+02  1.46e+02 1.83e-05  4.33e-04  2514s
+  32   5.23481685e-03 -2.02287809e+02  1.41e+02 1.57e-05  3.81e-04  2599s
+  33   4.60799326e-03 -1.92867872e+02  1.17e+02 1.50e-05  3.31e-04  2682s
+  34   4.38450331e-03 -7.52466458e+01  1.10e+02 5.86e-06  1.59e-04  2765s
+  35   4.28766351e-03 -7.10053667e+01  1.08e+02 5.53e-06  1.48e-04  2849s
+  36   4.13149356e-03 -5.89101247e+01  1.02e+02 4.58e-06  1.26e-04  2933s
+  37   4.08243348e-03 -5.43931153e+01  1.01e+02 4.22e-06  1.18e-04  3017s
+  38   4.05220247e-03 -5.26806696e+01  9.99e+01 4.09e-06  1.15e-04  3075s
+  39   3.84353046e-03 -4.92516135e+01  9.42e+01 3.82e-06  1.07e-04  3144s
+  40   3.39098458e-03 -3.35892885e+01  8.23e+01 2.58e-06  7.36e-05  3228s
+  41   3.20972666e-03 -2.93773953e+01  7.76e+01 2.25e-06  6.43e-05  3298s
+  42   3.07416062e-03 -2.54544853e+01  7.39e+01 1.94e-06  5.63e-05  3380s
+  43   2.68965496e-03 -1.77949924e+01  6.38e+01 1.34e-06  4.00e-05  3464s
+  44   2.65219230e-03 -1.48140497e+01  6.28e+01 1.11e-06  3.51e-05  3533s
+  45   2.54362442e-03 -1.40706041e+01  6.03e+01 1.06e-06  3.29e-05  3617s
+  46   1.85308723e-03 -1.36635414e+01  4.43e+01 1.02e-06  2.65e-05  3703s
+  47   1.79781548e-03 -8.36932650e+00  4.31e+01 6.17e-07  1.86e-05  3762s
+  48   1.34662189e-03 -6.46039361e+00  3.22e+01 4.72e-07  1.31e-05  3844s
+  49   1.15195010e-03 -4.03749743e+00  2.77e+01 2.88e-07  8.70e-06  3925s
+  50   9.49557266e-04 -3.06931122e+00  2.28e+01 2.16e-07  6.45e-06  4006s
+  51   9.25252689e-04 -2.84128672e+00  2.23e+01 1.99e-07  6.02e-06  4087s
+  52   6.19778132e-04 -1.65635168e+00  1.49e+01 1.13e-07  3.47e-06  4162s
+  53   5.53948020e-04 -6.89473985e-01  1.34e+01 4.43e-08  1.95e-06  4237s
+  54   5.04343078e-04 -6.46828873e-01  1.22e+01 4.15e-08  1.78e-06  4312s
+  55   4.52240767e-04 -6.01852658e-01  1.09e+01 3.85e-08  1.60e-06  4386s
+  56   3.76179171e-04 -4.16336152e-01  9.08e+00 2.58e-08  1.19e-06  4462s
+  57   2.93436151e-04 -3.88851703e-01  7.11e+00 2.40e-08  1.02e-06  4526s
+  58   2.24560340e-04 -2.50262029e-01  5.44e+00 1.50e-08  6.84e-07  4601s
+  59   1.80576445e-04 -1.34551586e-01  4.36e+00 7.72e-09  4.30e-07  4676s
+  60   4.03203500e-05 -5.03865167e-02  9.62e-01 2.73e-09  1.51e-07  4739s
+  61   2.99173197e-05 -2.88816415e-02  7.11e-01 1.55e-09  9.10e-08  4814s
+  62   1.99727038e-06 -1.81323969e-03  4.51e-02 1.94e-10  1.11e-08  4876s
+  63   1.99630887e-09 -6.08539374e-06  5.78e-09 4.06e-12  6.32e-11  4925s
+
+Barrier solved model in 63 iterations and 4925.15 seconds (187.31 work units)
+Optimal objective 1.99630887e-09
+
+{
+  "objective": "total_offshore_wind_installed",
+  "direction_requested": "min",
+  "epsilon": 0.04,
+  "optimal_tac": 99.87,
+  "year": 2018,
+  "use_all_regions": true,
+  "use_full_neighbours": false,
+  "runs": {
+    "min": {
+      "status": 2,
+      "TAC": 103.86479735940733,
+      "mga_objective_value": 1.996308872468029e-09,
+      "runtime_s": 4925.447108030319,
+      "model_build_time_s": 31.571472858078778
+    }
+  },
+  "summary_csv": "/home/otr70680/Results/mga_2018_full/mga_summary.csv"
+}
+DONE mga task_id=62 -> /home/otr70680/Results/mga_2018_full/mga_summary.csv

@@ -1,0 +1,108 @@
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Gurobi: solver params — AggFill=1, BarConvTol=1e-05, BarHomogeneous=1, Crossover=0, Method=2, Presolve=2
+VRES capacity variables: 14 of 21 (omitted when max cap=0: 7); UBs from input min=0.0000 GW, max=38.5390 GW.
+DC transmission cap UB: 100.000000 GW (fixed artificial bound).
+H2 pipeline cap UB: 100.000000 GW (fixed artificial bound).
+Li-ion cap UB: 200.0 GWh per region (fixed artificial bound).
+H2 conversion caps: electrolyzer <= 200.0 GW, CCGT <= 200.0 GW per region.
+H2 cavern: no storage variables (no salt data or all regions zero/missing).
+Gurobi: optimizing (solver progress below)...
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 17704 rows, 14420 columns and 179790 nonzeros
+Model fingerprint: 0x353b3862
+Coefficient statistics:
+  Matrix range     [6e-04, 2e+00]
+  Objective range  [6e-04, 1e-01]
+  Bounds range     [5e+00, 2e+03]
+  RHS range        [7e-01, 1e+01]
+Presolve removed 1799 rows and 1757 columns
+Presolve time: 0.10s
+Presolved: 15905 rows, 12663 columns, 177709 nonzeros
+Ordering time: 0.02s
+
+Barrier statistics:
+ Dense cols : 70
+ AA' NZ     : 1.153e+05
+ Factor NZ  : 4.982e+05 (roughly 12 MB of memory)
+ Factor Ops : 1.095e+08 (less than 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   2.60393336e+02 -1.02919459e+05  1.05e+02 5.89e-03  1.10e+01     1s
+   1   3.18346553e+02 -3.33026237e+04  7.38e+01 1.12e-01  3.17e+00     1s
+   2   1.38193755e+02 -3.11646376e+03  8.88e+00 9.46e-03  2.29e-01     2s
+   3   7.07088956e+01 -2.75644180e+02  1.04e+00 1.05e-03  2.19e-02     2s
+   4   4.39075126e+01 -1.40545758e+01  2.63e-01 7.75e-05  3.33e-03     3s
+   5   2.06294276e+01 -2.84251401e+00  7.18e-02 1.51e-05  1.21e-03     3s
+   6   1.81388833e+01  7.28830594e+00  5.57e-02 5.37e-13  5.45e-04     4s
+   7   1.37337374e+01  9.37067714e+00  2.49e-02 6.01e-13  2.18e-04     4s
+   8   1.18973227e+01  1.05281656e+01  7.54e-03 3.83e-14  6.83e-05     5s
+   9   1.14017063e+01  1.09207336e+01  2.53e-03 1.52e-13  2.39e-05     5s
+  10   1.12831993e+01  1.10215315e+01  1.36e-03 1.78e-13  1.30e-05     6s
+  11   1.12659378e+01  1.10532139e+01  1.18e-03 2.25e-13  1.06e-05     6s
+  12   1.12421356e+01  1.11059750e+01  9.25e-04 7.41e-13  6.86e-06     7s
+  13   1.12164693e+01  1.11276223e+01  6.72e-04 1.54e-12  4.51e-06     7s
+  14   1.11925256e+01  1.11437200e+01  4.25e-04 1.56e-11  2.50e-06     8s
+  15   1.11753142e+01  1.11476940e+01  2.31e-04 1.31e-11  1.41e-06     8s
+  16   1.11645832e+01  1.11519978e+01  1.10e-04 3.03e-11  6.44e-07     9s
+  17   1.11606307e+01  1.11540616e+01  6.43e-05 7.04e-11  3.39e-07     9s
+  18   1.11581452e+01  1.11547373e+01  3.59e-05 2.02e-11  1.77e-07    10s
+  19   1.11565468e+01  1.11550449e+01  1.69e-05 2.63e-12  7.85e-08    10s
+  20   1.11553916e+01  1.11550735e+01  3.43e-06 1.81e-12  1.65e-08    11s
+  21   1.11551766e+01  1.11551354e+01  5.16e-07 9.52e-12  2.16e-09    11s
+
+Barrier solved model in 21 iterations and 11.47 seconds (0.40 work units)
+Optimal objective 1.11551766e+01
+
+Gurobi: finished. Status=2  Obj=11.15517658173017
+{
+  "task_id": 0,
+  "prefix": "reg_K4_year2018_greedy_greedy_efficiency_metric_task0",
+  "run_record": "/home/otr70680/Results/test_tsa/reg_K4_year2018_greedy_greedy_efficiency_metric_task0/run_record.json",
+  "tsa": true,
+  "solver_mode": "medoid",
+  "typical_period_ids": [
+    181,
+    75,
+    341,
+    295
+  ],
+  "n_original_periods": 365,
+  "status": 2,
+  "TAC": 11.15517658173017,
+  "timing_s": {
+    "read_in": 0.19722970994189382,
+    "typical_selection": 1.0175532570574433,
+    "representation": 0.6480645249830559,
+    "gurobi_wall": 12.35734352900181,
+    "gurobi_build": 0.6403579110046849,
+    "gurobi_optimize": 11.678329955087975,
+    "total": 14.22031343402341
+  }
+}
+DONE aggregation task_id=0 -> /home/otr70680/Results/test_tsa

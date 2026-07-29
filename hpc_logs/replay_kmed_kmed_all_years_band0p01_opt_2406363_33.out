@@ -1,0 +1,95 @@
+Replay task 33: /home/otr70680/Results/kmed_kmed_all_years/reg_K30_year2013_kmeds_kmed_efficiency_metric_task185/run_record.json
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 43.17s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922276 rows, 1787465 columns and 9423685 nonzeros
+Model fingerprint: 0x5c908d2e
+Coefficient statistics:
+  Matrix range     [1e-03, 2e+01]
+  Objective range  [2e-05, 1e+00]
+  Bounds range     [7e-04, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 1622 rows and 48 columns (presolve time = 5s)...
+Presolve removed 1622 rows and 48 columns
+Presolve time: 7.81s
+Presolved: 2920654 rows, 1787417 columns, 9420441 nonzeros
+Elapsed ordering time = 29s
+Elapsed ordering time = 30s
+Elapsed ordering time = 35s
+Ordering time: 121.24s
+
+Barrier statistics:
+ Dense cols : 367
+ AA' NZ     : 1.150e+07
+ Factor NZ  : 1.057e+08 (roughly 3.0 GB of memory)
+ Factor Ops : 6.021e+10 (less than 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.28031096e+06 -1.04903131e+05  2.84e+06 4.47e-02  6.52e+05   166s
+   1   1.30647753e+06 -3.82240247e+05  2.76e+06 4.21e+00  6.08e+05   207s
+   2   1.30105212e+06 -2.26833185e+06  2.49e+06 3.28e+00  5.01e+05   259s
+   3   1.32341731e+06 -4.03245418e+06  1.65e+06 2.45e+00  3.99e+05   327s
+   4   1.43738982e+05 -1.69432226e+06  1.71e+05 9.90e-01  1.80e+04   392s
+   5   1.01025004e+05 -8.26399580e+05  1.19e+05 4.21e-01  5.93e+03   470s
+   6   2.26230710e+04 -2.38191778e+05  3.62e+04 1.36e-01  6.40e+02   564s
+   7   5.42608578e+03 -6.48292055e+04  8.12e+03 6.84e-01  7.33e+01   657s
+   8   2.80911506e+03 -2.76355435e+04  3.91e+03 2.21e-01  2.49e+01   751s
+   9   1.83468993e+03 -2.61521477e+04  2.46e+03 2.04e-01  1.63e+01   814s
+  10   6.82291748e+02 -9.57650718e+03  7.85e+02 2.98e-01  4.24e+00   890s
+  11   2.91779480e+02 -4.84291666e+03  2.42e+02 2.29e-01  1.35e+00   951s
+  12   1.86132507e+02 -2.75239241e+03  9.67e+01 2.33e-01  5.83e-01  1006s
+  13   1.72478239e+02 -1.83546668e+03  7.79e+01 1.48e-01  4.04e-01  1072s
+  14   1.51889760e+02 -1.35244447e+03  5.00e+01 1.51e-01  2.72e-01  1138s
+  15   1.41107780e+02 -9.87014521e+02  3.53e+01 2.44e-01  1.91e-01  1214s
+  16   1.28082336e+02 -6.29174776e+02  1.73e+01 2.98e-01  1.12e-01  1333s
+  17   1.22564495e+02 -1.70387191e+02  9.72e+00 1.14e-01  4.14e-02  1534s
+  18   1.20492004e+02 -5.06261469e+01  7.17e+00 6.59e-02  2.38e-02  1614s
+  19   1.19187769e+02  3.68620716e+01  5.60e+00 3.13e-02  1.13e-02  1693s
+  20   1.18865207e+02  5.96467553e+01  5.13e+00 2.18e-02  7.96e-03  1758s
+  21   1.17372895e+02  6.82930134e+01  4.16e+00 1.79e-02  6.36e-03  1807s
+  22   1.17252027e+02  6.76635060e+01  4.15e+00 1.73e-02  6.22e-03  1871s
+  23   1.16617717e+02  7.26222102e+01  3.90e+00 1.46e-02  5.30e-03  1950s
+  24   1.16439091e+02  7.48815888e+01  3.84e+00 1.36e-02  4.95e-03  2013s
+  25   1.15502887e+02  8.89763188e+01  3.41e+00 8.17e-03  3.00e-03  2106s
+  26   1.12623864e+02  9.53582444e+01  2.20e+00 5.31e-03  1.87e-03  2201s
+  27   1.10915599e+02  9.79802559e+01  1.65e+00 3.94e-03  1.36e-03  2295s
+  28   1.10310699e+02  9.93739507e+01  1.50e+00 3.09e-03  1.09e-03  2374s
+  29   1.09286585e+02  1.00647090e+02  1.23e+00 2.30e-03  8.17e-04  2468s
+  30   1.07640232e+02  1.01488745e+02  8.14e-01 1.80e-03  6.09e-04  2563s
+  31   1.07138301e+02  1.01943059e+02  7.11e-01 1.35e-03  4.72e-04  2658s
+  32   1.06369741e+02  1.02311399e+02  5.48e-01 1.07e-03  3.69e-04  2752s
+  33   1.06251837e+02  1.02488889e+02  5.23e-01 8.87e-04  3.19e-04  2848s
+  34   1.06049919e+02  1.02518175e+02  4.81e-01 8.66e-04  3.06e-04  2942s
+  35   1.05772610e+02  1.02680695e+02  4.22e-01 7.45e-04  2.64e-04  3037s
+  36   1.05338286e+02  1.02827058e+02  3.33e-01 6.40e-04  2.22e-04  3132s
+  37   1.05323886e+02  1.02899742e+02  3.30e-01 5.84e-04  2.06e-04  3198s
+  38   1.05277933e+02  1.02954522e+02  3.20e-01 5.47e-04  1.95e-04  3277s
+  39   1.05187560e+02  1.03065231e+02  3.02e-01 4.28e-04  1.62e-04  3341s
+  40   1.04926974e+02  1.03154746e+02  2.51e-01 3.58e-04  1.35e-04  3436s
+  41   1.04796575e+02  1.03250841e+02  2.26e-01 2.77e-04  1.10e-04  3529s

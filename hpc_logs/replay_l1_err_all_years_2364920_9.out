@@ -1,0 +1,102 @@
+Replay task 9: /home/otr70680/Results/l1_err_all_years/reg_K30_year1989_kmeds_LS_lp_error_1_task348/run_record.json
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 35.08s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922276 rows, 1787465 columns and 9423357 nonzeros
+Model fingerprint: 0x416ed642
+Coefficient statistics:
+  Matrix range     [1e-03, 2e+01]
+  Objective range  [2e-05, 1e+00]
+  Bounds range     [5e-03, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 644 rows and 48 columns (presolve time = 5s)...
+Presolve removed 644 rows and 48 columns
+Presolve time: 6.84s
+Presolved: 2921632 rows, 1787417 columns, 9422069 nonzeros
+Elapsed ordering time = 17s
+Ordering time: 32.72s
+
+Barrier statistics:
+ Dense cols : 367
+ AA' NZ     : 1.150e+07
+ Factor NZ  : 1.065e+08 (roughly 3.0 GB of memory)
+ Factor Ops : 6.398e+10 (less than 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.12264962e+06 -4.39905184e+04  2.60e+06 4.17e-02  5.87e+05    49s
+   1   1.14591073e+06 -2.38374583e+05  2.53e+06 4.41e+00  5.57e+05    58s
+   2   1.14205272e+06 -4.47774177e+06  2.26e+06 2.77e+00  3.83e+05    70s
+   3   1.15967203e+06 -1.16967344e+07  1.49e+06 8.97e-01  1.75e+05    84s
+   4   4.69843847e+04 -7.37128099e+05  6.21e+04 6.73e-02  6.03e+02    99s
+   5   1.28793078e+04 -2.66772597e+05  1.71e+04 2.32e-02  9.37e+01   115s
+   6   6.05197958e+03 -1.07162530e+05  7.86e+03 8.93e-03  2.99e+01   136s
+   7   2.80840914e+03 -7.18306297e+04  3.53e+03 1.69e-02  1.29e+01   152s
+   8   1.46501069e+03 -3.81511143e+04  1.75e+03 4.86e-02  5.77e+00   165s
+   9   1.16849465e+03 -3.21786564e+04  1.37e+03 5.45e-02  4.44e+00   176s
+  10   6.29213050e+02 -1.95647658e+04  6.68e+02 7.78e-02  2.17e+00   186s
+  11   2.75448211e+02 -9.95078039e+03  2.16e+02 1.02e-01  7.82e-01   196s
+  12   1.62850493e+02 -5.89573817e+03  7.39e+01 1.16e-01  3.46e-01   207s
+  13   1.41553035e+02 -4.04430625e+03  4.70e+01 7.56e-02  2.25e-01   221s
+  14   1.29266140e+02 -2.12778741e+03  3.14e+01 3.62e-02  1.22e-01   233s
+  15   1.21444456e+02 -1.25949333e+03  2.15e+01 2.10e-02  7.33e-02   244s
+  16   1.15152418e+02 -6.82233080e+02  1.32e+01 1.18e-02  4.01e-02   255s
+  17   1.10868417e+02 -3.08161730e+02  7.18e+00 5.93e-03  2.00e-02   269s
+  18   1.09100735e+02 -1.83690817e+02  5.44e+00 4.08e-03  1.38e-02   279s
+  19   1.07094354e+02 -7.93089109e+01  3.70e+00 2.54e-03  8.72e-03   293s
+  20   1.05566086e+02 -1.65070507e+01  2.69e+00 1.60e-03  5.83e-03   310s
+  21   1.04672213e+02  8.11548463e+00  2.09e+00 1.21e-03  4.82e-03   323s
+  22   1.04471435e+02  1.97031884e+01  1.64e+00 9.72e-04  4.62e-03   339s
+  23   1.05304928e+02  2.79357438e+01  1.43e+00 6.55e-04  5.34e-03   359s
+  24   1.06938798e+02  2.97546489e+01  1.37e+00 1.52e-04  8.27e-03   379s
+  25   1.07752196e+02 -9.41432064e+02  1.36e+00 2.16e-06  1.05e+01   396s
+  26*  1.07783008e+02  2.87699869e+06  1.31e+00 1.07e-02  1.78e-01   407s
+  27*  1.07781448e+02  8.06394756e+11  4.00e-06 8.78e-03  2.43e-07   422s
+
+Barrier performed 27 iterations in 421.61 seconds (68.76 work units)
+Infeasible model
+
+{
+  "band_epsilon": 0.01,
+  "feasibility_only": false,
+  "run_record_path": "/rwthfs/rz/cluster/home/otr70680/Results/l1_err_all_years/reg_K30_year1989_kmeds_LS_lp_error_1_task348/run_record.json",
+  "prefix": "reg_K30_year1989_kmeds_LS_lp_error_1_task348",
+  "source_task_id": 348,
+  "year": 1989,
+  "tsa": true,
+  "solver_mode": "medoid",
+  "metric_name": "lp_error",
+  "source_tac": 91.40652820051106,
+  "status": 3,
+  "replay_tac": null,
+  "runtime_s": 421.7935938835144,
+  "model_build_time_s": 35.07699815905653,
+  "feasible": false,
+  "summary_csv": "/home/otr70680/Results/l1_err_all_years/replay_summary.csv"
+}
+DONE replay task_id=9 -> /home/otr70680/Results/l1_err_all_years/replay_summary.csv

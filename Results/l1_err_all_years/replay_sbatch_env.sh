@@ -1,0 +1,6 @@
+export PROJECT_ROOT=/home/otr70680
+export RESULTS_ROOT=/home/otr70680/Results/l1_err_all_years
+export BAND_EPSILON=0.01
+export FEASIBILITY_ONLY=false
+export OUT_CSV=/home/otr70680/Results/l1_err_all_years/replay_summary.csv
+export MANIFEST_PATH=/home/otr70680/Results/l1_err_all_years/replay_manifest.txt

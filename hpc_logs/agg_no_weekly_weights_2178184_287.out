@@ -1,0 +1,868 @@
+local_search: building day cache...
+local_search: precomputing original metric baselines...
+local_search medoid: metric='extremevalue_perc_days_under_x', K=30, n_periods=365, n_swap_units=335, n_restarts=50, passes=until local optimum
+restart 1/50 (random): initial objective=0.151549
+  pass 1: objective=0.0434442, swaps_in_pass=268, total_swaps=268
+  pass 2: objective=0.0284573, swaps_in_pass=106, total_swaps=374
+  pass 3: objective=0.0199119, swaps_in_pass=89, total_swaps=463
+  pass 4: objective=0.0159872, swaps_in_pass=61, total_swaps=524
+  pass 5: objective=0.0141879, swaps_in_pass=40, total_swaps=564
+  pass 6: objective=0.0128724, swaps_in_pass=21, total_swaps=585
+  pass 7: objective=0.0122581, swaps_in_pass=13, total_swaps=598
+  pass 8: objective=0.0113285, swaps_in_pass=18, total_swaps=616
+  pass 9: objective=0.0104588, swaps_in_pass=16, total_swaps=632
+  pass 10: objective=0.0102957, swaps_in_pass=4, total_swaps=636
+  pass 11: objective=0.0102957, swaps_in_pass=0, total_swaps=636
+restart 1/50 (random) done: objective=0.0102957, swaps=636, passes=11
+restart 2/50 (random): initial objective=0.16739
+  pass 1: objective=0.0446673, swaps_in_pass=265, total_swaps=265
+  pass 2: objective=0.0308328, swaps_in_pass=128, total_swaps=393
+  pass 3: objective=0.0222222, swaps_in_pass=99, total_swaps=492
+  pass 4: objective=0.0182594, swaps_in_pass=69, total_swaps=561
+  pass 5: objective=0.0157589, swaps_in_pass=53, total_swaps=614
+  pass 6: objective=0.0144379, swaps_in_pass=30, total_swaps=644
+  pass 7: objective=0.0131442, swaps_in_pass=33, total_swaps=677
+  pass 8: objective=0.0123723, swaps_in_pass=16, total_swaps=693
+  pass 9: objective=0.0121005, swaps_in_pass=7, total_swaps=700
+  pass 10: objective=0.0121005, swaps_in_pass=0, total_swaps=700
+restart 2/50 (random) done: objective=0.0121005, swaps=700, passes=10
+restart 3/50 (random): initial objective=0.150951
+  pass 1: objective=0.0378561, swaps_in_pass=261, total_swaps=261
+  pass 2: objective=0.0235214, swaps_in_pass=119, total_swaps=380
+  pass 3: objective=0.0176451, swaps_in_pass=77, total_swaps=457
+  pass 4: objective=0.0139378, swaps_in_pass=58, total_swaps=515
+  pass 5: objective=0.0116656, swaps_in_pass=38, total_swaps=553
+  pass 6: objective=0.0104371, swaps_in_pass=27, total_swaps=580
+  pass 7: objective=0.0102848, swaps_in_pass=8, total_swaps=588
+  pass 8: objective=0.0102848, swaps_in_pass=0, total_swaps=588
+restart 3/50 (random) done: objective=0.0102848, swaps=588, passes=8
+restart 4/50 (random): initial objective=0.149462
+  pass 1: objective=0.0398021, swaps_in_pass=275, total_swaps=275
+  pass 2: objective=0.0238802, swaps_in_pass=123, total_swaps=398
+  pass 3: objective=0.0181942, swaps_in_pass=79, total_swaps=477
+  pass 4: objective=0.0163405, swaps_in_pass=50, total_swaps=527
+  pass 5: objective=0.0141553, swaps_in_pass=42, total_swaps=569
+  pass 6: objective=0.0126549, swaps_in_pass=32, total_swaps=601
+  pass 7: objective=0.011633, swaps_in_pass=17, total_swaps=618
+  pass 8: objective=0.0114264, swaps_in_pass=6, total_swaps=624
+  pass 9: objective=0.0113503, swaps_in_pass=2, total_swaps=626
+  pass 10: objective=0.0113503, swaps_in_pass=0, total_swaps=626
+restart 4/50 (random) done: objective=0.0113503, swaps=626, passes=10
+restart 5/50 (random): initial objective=0.159165
+  pass 1: objective=0.0408404, swaps_in_pass=273, total_swaps=273
+  pass 2: objective=0.0290117, swaps_in_pass=117, total_swaps=390
+  pass 3: objective=0.0208415, swaps_in_pass=89, total_swaps=479
+  pass 4: objective=0.0172429, swaps_in_pass=61, total_swaps=540
+  pass 5: objective=0.0148511, swaps_in_pass=39, total_swaps=579
+  pass 6: objective=0.0131333, swaps_in_pass=41, total_swaps=620
+  pass 7: objective=0.0122037, swaps_in_pass=27, total_swaps=647
+  pass 8: objective=0.0114264, swaps_in_pass=24, total_swaps=671
+  pass 9: objective=0.0107197, swaps_in_pass=12, total_swaps=683
+  pass 10: objective=0.00986084, swaps_in_pass=11, total_swaps=694
+  pass 11: objective=0.00981735, swaps_in_pass=4, total_swaps=698
+  pass 12: objective=0.00981735, swaps_in_pass=0, total_swaps=698
+restart 5/50 (random) done: objective=0.00981735, swaps=698, passes=12
+restart 6/50 (random): initial objective=0.159421
+  pass 1: objective=0.0425419, swaps_in_pass=255, total_swaps=255
+  pass 2: objective=0.0295608, swaps_in_pass=114, total_swaps=369
+  pass 3: objective=0.0232496, swaps_in_pass=82, total_swaps=451
+  pass 4: objective=0.0185964, swaps_in_pass=69, total_swaps=520
+  pass 5: objective=0.0157099, swaps_in_pass=59, total_swaps=579
+  pass 6: objective=0.0140248, swaps_in_pass=32, total_swaps=611
+  pass 7: objective=0.0128832, swaps_in_pass=26, total_swaps=637
+  pass 8: objective=0.0116982, swaps_in_pass=28, total_swaps=665
+  pass 9: objective=0.010948, swaps_in_pass=24, total_swaps=689
+  pass 10: objective=0.0106871, swaps_in_pass=8, total_swaps=697
+  pass 11: objective=0.0105132, swaps_in_pass=5, total_swaps=702
+  pass 12: objective=0.00958904, swaps_in_pass=19, total_swaps=721
+  pass 13: objective=0.00924114, swaps_in_pass=8, total_swaps=729
+  pass 14: objective=0.00905632, swaps_in_pass=7, total_swaps=736
+  pass 15: objective=0.00895847, swaps_in_pass=2, total_swaps=738
+  pass 16: objective=0.00895847, swaps_in_pass=0, total_swaps=738
+restart 6/50 (random) done: objective=0.00895847, swaps=738, passes=16
+restart 7/50 (random): initial objective=0.154197
+  pass 1: objective=0.0422483, swaps_in_pass=269, total_swaps=269
+  pass 2: objective=0.0241194, swaps_in_pass=146, total_swaps=415
+  pass 3: objective=0.0189933, swaps_in_pass=80, total_swaps=495
+  pass 4: objective=0.0158839, swaps_in_pass=52, total_swaps=547
+  pass 5: objective=0.0145032, swaps_in_pass=29, total_swaps=576
+  pass 6: objective=0.0128615, swaps_in_pass=42, total_swaps=618
+  pass 7: objective=0.0112851, swaps_in_pass=33, total_swaps=651
+  pass 8: objective=0.00970863, swaps_in_pass=30, total_swaps=681
+  pass 9: objective=0.0092194, swaps_in_pass=17, total_swaps=698
+  pass 10: objective=0.00896391, swaps_in_pass=10, total_swaps=708
+  pass 11: objective=0.00891498, swaps_in_pass=1, total_swaps=709
+  pass 12: objective=0.00891498, swaps_in_pass=0, total_swaps=709
+restart 7/50 (random) done: objective=0.00891498, swaps=709, passes=12
+restart 8/50 (random): initial objective=0.161231
+  pass 1: objective=0.0423081, swaps_in_pass=272, total_swaps=272
+  pass 2: objective=0.0300391, swaps_in_pass=113, total_swaps=385
+  pass 3: objective=0.0209176, swaps_in_pass=101, total_swaps=486
+  pass 4: objective=0.0172048, swaps_in_pass=53, total_swaps=539
+  pass 5: objective=0.0156882, swaps_in_pass=27, total_swaps=566
+  pass 6: objective=0.0147478, swaps_in_pass=25, total_swaps=591
+  pass 7: objective=0.0135138, swaps_in_pass=32, total_swaps=623
+  pass 8: objective=0.0127093, swaps_in_pass=18, total_swaps=641
+  pass 9: objective=0.0122092, swaps_in_pass=14, total_swaps=655
+  pass 10: objective=0.0120787, swaps_in_pass=3, total_swaps=658
+  pass 11: objective=0.0118504, swaps_in_pass=10, total_swaps=668
+  pass 12: objective=0.0118504, swaps_in_pass=0, total_swaps=668
+restart 8/50 (random) done: objective=0.0118504, swaps=668, passes=12
+restart 9/50 (random): initial objective=0.130708
+  pass 1: objective=0.0375843, swaps_in_pass=250, total_swaps=250
+  pass 2: objective=0.0208361, swaps_in_pass=135, total_swaps=385
+  pass 3: objective=0.0143944, swaps_in_pass=90, total_swaps=475
+  pass 4: objective=0.011758, swaps_in_pass=46, total_swaps=521
+  pass 5: objective=0.0104914, swaps_in_pass=22, total_swaps=543
+  pass 6: objective=0.0098391, swaps_in_pass=15, total_swaps=558
+  pass 7: objective=0.00957817, swaps_in_pass=15, total_swaps=573
+  pass 8: objective=0.00945858, swaps_in_pass=2, total_swaps=575
+  pass 9: objective=0.00945858, swaps_in_pass=0, total_swaps=575
+restart 9/50 (random) done: objective=0.00945858, swaps=575, passes=9
+restart 10/50 (random): initial objective=0.157822
+  pass 1: objective=0.0355295, swaps_in_pass=268, total_swaps=268
+  pass 2: objective=0.0238476, swaps_in_pass=122, total_swaps=390
+  pass 3: objective=0.0194173, swaps_in_pass=70, total_swaps=460
+  pass 4: objective=0.0166504, swaps_in_pass=49, total_swaps=509
+  pass 5: objective=0.0147641, swaps_in_pass=39, total_swaps=548
+  pass 6: objective=0.0134703, swaps_in_pass=33, total_swaps=581
+  pass 7: objective=0.0121766, swaps_in_pass=24, total_swaps=605
+  pass 8: objective=0.0113938, swaps_in_pass=12, total_swaps=617
+  pass 9: objective=0.0104153, swaps_in_pass=17, total_swaps=634
+  pass 10: objective=0.00989346, swaps_in_pass=11, total_swaps=645
+  pass 11: objective=0.00957817, swaps_in_pass=12, total_swaps=657
+  pass 12: objective=0.00920309, swaps_in_pass=14, total_swaps=671
+  pass 13: objective=0.00906719, swaps_in_pass=5, total_swaps=676
+  pass 14: objective=0.00896934, swaps_in_pass=3, total_swaps=679
+  pass 15: objective=0.00882801, swaps_in_pass=2, total_swaps=681
+  pass 16: objective=0.00873016, swaps_in_pass=2, total_swaps=683
+  pass 17: objective=0.00873016, swaps_in_pass=0, total_swaps=683
+restart 10/50 (random) done: objective=0.00873016, swaps=683, passes=17
+restart 11/50 (random): initial objective=0.129659
+  pass 1: objective=0.0348989, swaps_in_pass=246, total_swaps=246
+  pass 2: objective=0.0228311, swaps_in_pass=106, total_swaps=352
+  pass 3: objective=0.0190585, swaps_in_pass=70, total_swaps=422
+  pass 4: objective=0.0167536, swaps_in_pass=48, total_swaps=470
+  pass 5: objective=0.0155251, swaps_in_pass=25, total_swaps=495
+  pass 6: objective=0.0130354, swaps_in_pass=49, total_swaps=544
+  pass 7: objective=0.0111111, swaps_in_pass=42, total_swaps=586
+  pass 8: objective=0.0103936, swaps_in_pass=17, total_swaps=603
+  pass 9: objective=0.0101653, swaps_in_pass=9, total_swaps=612
+  pass 10: objective=0.0101109, swaps_in_pass=2, total_swaps=614
+  pass 11: objective=0.0101109, swaps_in_pass=0, total_swaps=614
+restart 11/50 (random) done: objective=0.0101109, swaps=614, passes=11
+restart 12/50 (random): initial objective=0.125065
+  pass 1: objective=0.0385084, swaps_in_pass=264, total_swaps=264
+  pass 2: objective=0.0257991, swaps_in_pass=119, total_swaps=383
+  pass 3: objective=0.0174712, swaps_in_pass=85, total_swaps=468
+  pass 4: objective=0.0144651, swaps_in_pass=50, total_swaps=518
+  pass 5: objective=0.0116601, swaps_in_pass=36, total_swaps=554
+  pass 6: objective=0.010486, swaps_in_pass=30, total_swaps=584
+  pass 7: objective=0.0101544, swaps_in_pass=9, total_swaps=593
+  pass 8: objective=0.0101435, swaps_in_pass=2, total_swaps=595
+  pass 9: objective=0.0101218, swaps_in_pass=2, total_swaps=597
+  pass 10: objective=0.0101218, swaps_in_pass=0, total_swaps=597
+restart 12/50 (random) done: objective=0.0101218, swaps=597, passes=10
+restart 13/50 (random): initial objective=0.15586
+  pass 1: objective=0.0348717, swaps_in_pass=268, total_swaps=268
+  pass 2: objective=0.0217384, swaps_in_pass=123, total_swaps=391
+  pass 3: objective=0.0176017, swaps_in_pass=70, total_swaps=461
+  pass 4: objective=0.013753, swaps_in_pass=56, total_swaps=517
+  pass 5: objective=0.0121113, swaps_in_pass=41, total_swaps=558
+  pass 6: objective=0.0109915, swaps_in_pass=22, total_swaps=580
+  pass 7: objective=0.0093716, swaps_in_pass=33, total_swaps=613
+  pass 8: objective=0.00850185, swaps_in_pass=30, total_swaps=643
+  pass 9: objective=0.00802348, swaps_in_pass=19, total_swaps=662
+  pass 10: objective=0.00802348, swaps_in_pass=0, total_swaps=662
+restart 13/50 (random) done: objective=0.00802348, swaps=662, passes=10
+restart 14/50 (random): initial objective=0.148434
+  pass 1: objective=0.0386606, swaps_in_pass=259, total_swaps=259
+  pass 2: objective=0.0246575, swaps_in_pass=108, total_swaps=367
+  pass 3: objective=0.0197978, swaps_in_pass=79, total_swaps=446
+  pass 4: objective=0.0169222, swaps_in_pass=64, total_swaps=510
+  pass 5: objective=0.0139106, swaps_in_pass=56, total_swaps=566
+  pass 6: objective=0.0118341, swaps_in_pass=47, total_swaps=613
+  pass 7: objective=0.0105512, swaps_in_pass=28, total_swaps=641
+  pass 8: objective=0.00984997, swaps_in_pass=26, total_swaps=667
+  pass 9: objective=0.00933899, swaps_in_pass=12, total_swaps=679
+  pass 10: objective=0.00890411, swaps_in_pass=8, total_swaps=687
+  pass 11: objective=0.00863775, swaps_in_pass=11, total_swaps=698
+  pass 12: objective=0.00846923, swaps_in_pass=7, total_swaps=705
+  pass 13: objective=0.00846923, swaps_in_pass=0, total_swaps=705
+restart 14/50 (random) done: objective=0.00846923, swaps=705, passes=13
+restart 15/50 (random): initial objective=0.150478
+  pass 1: objective=0.0422211, swaps_in_pass=268, total_swaps=268
+  pass 2: objective=0.0249946, swaps_in_pass=129, total_swaps=397
+  pass 3: objective=0.0190041, swaps_in_pass=84, total_swaps=481
+  pass 4: objective=0.0170417, swaps_in_pass=32, total_swaps=513
+  pass 5: objective=0.0149924, swaps_in_pass=38, total_swaps=551
+  pass 6: objective=0.0140357, swaps_in_pass=27, total_swaps=578
+  pass 7: objective=0.0135192, swaps_in_pass=14, total_swaps=592
+  pass 8: objective=0.0132529, swaps_in_pass=8, total_swaps=600
+  pass 9: objective=0.0131333, swaps_in_pass=3, total_swaps=603
+  pass 10: objective=0.012992, swaps_in_pass=5, total_swaps=608
+  pass 11: objective=0.0126332, swaps_in_pass=11, total_swaps=619
+  pass 12: objective=0.0116493, swaps_in_pass=15, total_swaps=634
+  pass 13: objective=0.0103936, swaps_in_pass=30, total_swaps=664
+  pass 14: objective=0.00980648, swaps_in_pass=10, total_swaps=674
+  pass 15: objective=0.00979561, swaps_in_pass=2, total_swaps=676
+  pass 16: objective=0.00979561, swaps_in_pass=0, total_swaps=676
+restart 15/50 (random) done: objective=0.00979561, swaps=676, passes=16
+restart 16/50 (random): initial objective=0.163802
+  pass 1: objective=0.0439226, swaps_in_pass=272, total_swaps=272
+  pass 2: objective=0.0270494, swaps_in_pass=139, total_swaps=411
+  pass 3: objective=0.0212981, swaps_in_pass=73, total_swaps=484
+  pass 4: objective=0.0174984, swaps_in_pass=71, total_swaps=555
+  pass 5: objective=0.0155306, swaps_in_pass=40, total_swaps=595
+  pass 6: objective=0.0148184, swaps_in_pass=17, total_swaps=612
+  pass 7: objective=0.0136551, swaps_in_pass=30, total_swaps=642
+  pass 8: objective=0.0128941, swaps_in_pass=18, total_swaps=660
+  pass 9: objective=0.012057, swaps_in_pass=19, total_swaps=679
+  pass 10: objective=0.0117797, swaps_in_pass=11, total_swaps=690
+  pass 11: objective=0.0106871, swaps_in_pass=25, total_swaps=715
+  pass 12: objective=0.010187, swaps_in_pass=12, total_swaps=727
+  pass 13: objective=0.00981735, swaps_in_pass=11, total_swaps=738
+  pass 14: objective=0.00954555, swaps_in_pass=9, total_swaps=747
+  pass 15: objective=0.00942596, swaps_in_pass=5, total_swaps=752
+  pass 16: objective=0.00933899, swaps_in_pass=4, total_swaps=756
+  pass 17: objective=0.00933899, swaps_in_pass=0, total_swaps=756
+restart 16/50 (random) done: objective=0.00933899, swaps=756, passes=17
+restart 17/50 (random): initial objective=0.155055
+  pass 1: objective=0.0415579, swaps_in_pass=259, total_swaps=259
+  pass 2: objective=0.0268972, swaps_in_pass=123, total_swaps=382
+  pass 3: objective=0.018167, swaps_in_pass=87, total_swaps=469
+  pass 4: objective=0.0144923, swaps_in_pass=53, total_swaps=522
+  pass 5: objective=0.0136878, swaps_in_pass=22, total_swaps=544
+  pass 6: objective=0.0129593, swaps_in_pass=16, total_swaps=560
+  pass 7: objective=0.0120352, swaps_in_pass=22, total_swaps=582
+  pass 8: objective=0.0113938, swaps_in_pass=20, total_swaps=602
+  pass 9: objective=0.0108393, swaps_in_pass=16, total_swaps=618
+  pass 10: objective=0.0105349, swaps_in_pass=10, total_swaps=628
+  pass 11: objective=0.0105349, swaps_in_pass=0, total_swaps=628
+restart 17/50 (random) done: objective=0.0105349, swaps=628, passes=11
+restart 18/50 (random): initial objective=0.156099
+  pass 1: objective=0.0390465, swaps_in_pass=269, total_swaps=269
+  pass 2: objective=0.023978, swaps_in_pass=116, total_swaps=385
+  pass 3: objective=0.0186236, swaps_in_pass=77, total_swaps=462
+  pass 4: objective=0.0157208, swaps_in_pass=48, total_swaps=510
+  pass 5: objective=0.0133072, swaps_in_pass=51, total_swaps=561
+  pass 6: objective=0.0119482, swaps_in_pass=38, total_swaps=599
+  pass 7: objective=0.0109154, swaps_in_pass=24, total_swaps=623
+  pass 8: objective=0.00994238, swaps_in_pass=27, total_swaps=650
+  pass 9: objective=0.00974125, swaps_in_pass=7, total_swaps=657
+  pass 10: objective=0.00939335, swaps_in_pass=10, total_swaps=667
+  pass 11: objective=0.0090998, swaps_in_pass=13, total_swaps=680
+  pass 12: objective=0.00903457, swaps_in_pass=4, total_swaps=684
+  pass 13: objective=0.00903457, swaps_in_pass=0, total_swaps=684
+restart 18/50 (random) done: objective=0.00903457, swaps=684, passes=13
+restart 19/50 (random): initial objective=0.15624
+  pass 1: objective=0.0448141, swaps_in_pass=268, total_swaps=268
+  pass 2: objective=0.0278811, swaps_in_pass=123, total_swaps=391
+  pass 3: objective=0.0225158, swaps_in_pass=87, total_swaps=478
+  pass 4: objective=0.0180365, swaps_in_pass=70, total_swaps=548
+  pass 5: objective=0.0144053, swaps_in_pass=66, total_swaps=614
+  pass 6: objective=0.0126767, swaps_in_pass=29, total_swaps=643
+  pass 7: objective=0.011247, swaps_in_pass=30, total_swaps=673
+  pass 8: objective=0.0101163, swaps_in_pass=29, total_swaps=702
+  pass 9: objective=0.00981735, swaps_in_pass=12, total_swaps=714
+  pass 10: objective=0.00942053, swaps_in_pass=12, total_swaps=726
+  pass 11: objective=0.00924114, swaps_in_pass=6, total_swaps=732
+  pass 12: objective=0.00924114, swaps_in_pass=0, total_swaps=732
+restart 19/50 (random) done: objective=0.00924114, swaps=732, passes=12
+restart 20/50 (random): initial objective=0.150935
+  pass 1: objective=0.0400304, swaps_in_pass=262, total_swaps=262
+  pass 2: objective=0.0271689, swaps_in_pass=124, total_swaps=386
+  pass 3: objective=0.0216895, swaps_in_pass=76, total_swaps=462
+  pass 4: objective=0.0161013, swaps_in_pass=77, total_swaps=539
+  pass 5: objective=0.0144814, swaps_in_pass=44, total_swaps=583
+  pass 6: objective=0.0129756, swaps_in_pass=39, total_swaps=622
+  pass 7: objective=0.0105893, swaps_in_pass=32, total_swaps=654
+  pass 8: objective=0.00990433, swaps_in_pass=14, total_swaps=668
+  pass 9: objective=0.00942053, swaps_in_pass=14, total_swaps=682
+  pass 10: objective=0.00934986, swaps_in_pass=3, total_swaps=685
+  pass 11: objective=0.00934986, swaps_in_pass=0, total_swaps=685
+restart 20/50 (random) done: objective=0.00934986, swaps=685, passes=11
+restart 21/50 (random): initial objective=0.159698
+  pass 1: objective=0.0424929, swaps_in_pass=268, total_swaps=268
+  pass 2: objective=0.0277723, swaps_in_pass=119, total_swaps=387
+  pass 3: objective=0.0194173, swaps_in_pass=101, total_swaps=488
+  pass 4: objective=0.0151772, swaps_in_pass=66, total_swaps=554
+  pass 5: objective=0.0126549, swaps_in_pass=48, total_swaps=602
+  pass 6: objective=0.011122, swaps_in_pass=38, total_swaps=640
+  pass 7: objective=0.0101544, swaps_in_pass=26, total_swaps=666
+  pass 8: objective=0.00921396, swaps_in_pass=24, total_swaps=690
+  pass 9: objective=0.00833877, swaps_in_pass=20, total_swaps=710
+  pass 10: objective=0.00811046, swaps_in_pass=6, total_swaps=716
+  pass 11: objective=0.00811046, swaps_in_pass=0, total_swaps=716
+restart 21/50 (random) done: objective=0.00811046, swaps=716, passes=11
+restart 22/50 (random): initial objective=0.174772
+  pass 1: objective=0.0479506, swaps_in_pass=268, total_swaps=268
+  pass 2: objective=0.0284301, swaps_in_pass=126, total_swaps=394
+  pass 3: objective=0.0197652, swaps_in_pass=85, total_swaps=479
+  pass 4: objective=0.0153403, swaps_in_pass=61, total_swaps=540
+  pass 5: objective=0.0121276, swaps_in_pass=59, total_swaps=599
+  pass 6: objective=0.0101055, swaps_in_pass=33, total_swaps=632
+  pass 7: objective=0.00925201, swaps_in_pass=16, total_swaps=648
+  pass 8: objective=0.00876277, swaps_in_pass=10, total_swaps=658
+  pass 9: objective=0.00876277, swaps_in_pass=0, total_swaps=658
+restart 22/50 (random) done: objective=0.00876277, swaps=658, passes=9
+restart 23/50 (random): initial objective=0.152495
+  pass 1: objective=0.0447978, swaps_in_pass=257, total_swaps=257
+  pass 2: objective=0.0296314, swaps_in_pass=120, total_swaps=377
+  pass 3: objective=0.0237062, swaps_in_pass=81, total_swaps=458
+  pass 4: objective=0.0192487, swaps_in_pass=74, total_swaps=532
+  pass 5: objective=0.0153077, swaps_in_pass=52, total_swaps=584
+  pass 6: objective=0.0126712, swaps_in_pass=44, total_swaps=628
+  pass 7: objective=0.0112959, swaps_in_pass=32, total_swaps=660
+  pass 8: objective=0.0104914, swaps_in_pass=23, total_swaps=683
+  pass 9: objective=0.0103175, swaps_in_pass=4, total_swaps=687
+  pass 10: objective=0.0103175, swaps_in_pass=0, total_swaps=687
+restart 23/50 (random) done: objective=0.0103175, swaps=687, passes=10
+restart 24/50 (random): initial objective=0.133806
+  pass 1: objective=0.0377528, swaps_in_pass=253, total_swaps=253
+  pass 2: objective=0.0240759, swaps_in_pass=113, total_swaps=366
+  pass 3: objective=0.019015, swaps_in_pass=82, total_swaps=448
+  pass 4: objective=0.0172048, swaps_in_pass=42, total_swaps=490
+  pass 5: objective=0.0153675, swaps_in_pass=39, total_swaps=529
+  pass 6: objective=0.0147695, swaps_in_pass=17, total_swaps=546
+  pass 7: objective=0.0143509, swaps_in_pass=10, total_swaps=556
+  pass 8: objective=0.0139704, swaps_in_pass=9, total_swaps=565
+  pass 9: objective=0.0134051, swaps_in_pass=11, total_swaps=576
+  pass 10: objective=0.0131333, swaps_in_pass=6, total_swaps=582
+  pass 11: objective=0.0125136, swaps_in_pass=8, total_swaps=590
+  pass 12: objective=0.0118504, swaps_in_pass=17, total_swaps=607
+  pass 13: objective=0.0113068, swaps_in_pass=10, total_swaps=617
+  pass 14: objective=0.0108719, swaps_in_pass=6, total_swaps=623
+  pass 15: objective=0.010013, swaps_in_pass=26, total_swaps=649
+  pass 16: objective=0.00919765, swaps_in_pass=15, total_swaps=664
+  pass 17: objective=0.00898021, swaps_in_pass=7, total_swaps=671
+  pass 18: objective=0.00895847, swaps_in_pass=2, total_swaps=673
+  pass 19: objective=0.00891498, swaps_in_pass=2, total_swaps=675
+  pass 20: objective=0.00891498, swaps_in_pass=0, total_swaps=675
+restart 24/50 (random) done: objective=0.00891498, swaps=675, passes=20
+restart 25/50 (random): initial objective=0.1389
+  pass 1: objective=0.0410687, swaps_in_pass=253, total_swaps=253
+  pass 2: objective=0.0275712, swaps_in_pass=122, total_swaps=375
+  pass 3: objective=0.0193955, swaps_in_pass=94, total_swaps=469
+  pass 4: objective=0.0151663, swaps_in_pass=79, total_swaps=548
+  pass 5: objective=0.0133616, swaps_in_pass=47, total_swaps=595
+  pass 6: objective=0.0115351, swaps_in_pass=42, total_swaps=637
+  pass 7: objective=0.0100457, swaps_in_pass=35, total_swaps=672
+  pass 8: objective=0.00912698, swaps_in_pass=22, total_swaps=694
+  pass 9: objective=0.00814307, swaps_in_pass=13, total_swaps=707
+  pass 10: objective=0.00779517, swaps_in_pass=6, total_swaps=713
+  pass 11: objective=0.00759948, swaps_in_pass=5, total_swaps=718
+  pass 12: objective=0.00752337, swaps_in_pass=2, total_swaps=720
+  pass 13: objective=0.00752337, swaps_in_pass=0, total_swaps=720
+restart 25/50 (random) done: objective=0.00752337, swaps=720, passes=13
+restart 26/50 (random): initial objective=0.159013
+  pass 1: objective=0.0490052, swaps_in_pass=265, total_swaps=265
+  pass 2: objective=0.0270385, swaps_in_pass=143, total_swaps=408
+  pass 3: objective=0.0217656, swaps_in_pass=71, total_swaps=479
+  pass 4: objective=0.0185258, swaps_in_pass=60, total_swaps=539
+  pass 5: objective=0.0161122, swaps_in_pass=52, total_swaps=591
+  pass 6: objective=0.0141553, swaps_in_pass=37, total_swaps=628
+  pass 7: objective=0.0125788, swaps_in_pass=38, total_swaps=666
+  pass 8: objective=0.0123505, swaps_in_pass=7, total_swaps=673
+  pass 9: objective=0.0114699, swaps_in_pass=11, total_swaps=684
+  pass 10: objective=0.010013, swaps_in_pass=24, total_swaps=708
+  pass 11: objective=0.00974125, swaps_in_pass=8, total_swaps=716
+  pass 12: objective=0.00974125, swaps_in_pass=0, total_swaps=716
+restart 26/50 (random) done: objective=0.00974125, swaps=716, passes=12
+restart 27/50 (random): initial objective=0.151604
+  pass 1: objective=0.0415525, swaps_in_pass=265, total_swaps=265
+  pass 2: objective=0.0262557, swaps_in_pass=118, total_swaps=383
+  pass 3: objective=0.0200424, swaps_in_pass=76, total_swaps=459
+  pass 4: objective=0.0176669, swaps_in_pass=41, total_swaps=500
+  pass 5: objective=0.0171559, swaps_in_pass=17, total_swaps=517
+  pass 6: objective=0.0170146, swaps_in_pass=3, total_swaps=520
+  pass 7: objective=0.0169928, swaps_in_pass=2, total_swaps=522
+  pass 8: objective=0.0169928, swaps_in_pass=0, total_swaps=522
+restart 27/50 (random) done: objective=0.0169928, swaps=522, passes=8
+restart 28/50 (random): initial objective=0.1442
+  pass 1: objective=0.0408241, swaps_in_pass=252, total_swaps=252
+  pass 2: objective=0.0228691, swaps_in_pass=138, total_swaps=390
+  pass 3: objective=0.0173733, swaps_in_pass=78, total_swaps=468
+  pass 4: objective=0.0150794, swaps_in_pass=44, total_swaps=512
+  pass 5: objective=0.0121983, swaps_in_pass=47, total_swaps=559
+  pass 6: objective=0.0102359, swaps_in_pass=40, total_swaps=599
+  pass 7: objective=0.00901283, swaps_in_pass=34, total_swaps=633
+  pass 8: objective=0.00869754, swaps_in_pass=8, total_swaps=641
+  pass 9: objective=0.0083279, swaps_in_pass=7, total_swaps=648
+  pass 10: objective=0.00825179, swaps_in_pass=2, total_swaps=650
+  pass 11: objective=0.00825179, swaps_in_pass=0, total_swaps=650
+restart 28/50 (random) done: objective=0.00825179, swaps=650, passes=11
+restart 29/50 (random): initial objective=0.152517
+  pass 1: objective=0.0380572, swaps_in_pass=275, total_swaps=275
+  pass 2: objective=0.0249293, swaps_in_pass=123, total_swaps=398
+  pass 3: objective=0.0196021, swaps_in_pass=65, total_swaps=463
+  pass 4: objective=0.0167754, swaps_in_pass=47, total_swaps=510
+  pass 5: objective=0.0147913, swaps_in_pass=38, total_swaps=548
+  pass 6: objective=0.0137693, swaps_in_pass=20, total_swaps=568
+  pass 7: objective=0.013242, swaps_in_pass=12, total_swaps=580
+  pass 8: objective=0.0125897, swaps_in_pass=8, total_swaps=588
+  pass 9: objective=0.0125027, swaps_in_pass=3, total_swaps=591
+  pass 10: objective=0.0123288, swaps_in_pass=3, total_swaps=594
+  pass 11: objective=0.0123288, swaps_in_pass=0, total_swaps=594
+restart 29/50 (random) done: objective=0.0123288, swaps=594, passes=11
+restart 30/50 (random): initial objective=0.151669
+  pass 1: objective=0.0435856, swaps_in_pass=263, total_swaps=263
+  pass 2: objective=0.027506, swaps_in_pass=117, total_swaps=380
+  pass 3: objective=0.0210698, swaps_in_pass=93, total_swaps=473
+  pass 4: objective=0.0173733, swaps_in_pass=61, total_swaps=534
+  pass 5: objective=0.0164166, swaps_in_pass=20, total_swaps=554
+  pass 6: objective=0.0151229, swaps_in_pass=24, total_swaps=578
+  pass 7: objective=0.0132692, swaps_in_pass=43, total_swaps=621
+  pass 8: objective=0.0116982, swaps_in_pass=40, total_swaps=661
+  pass 9: objective=0.0107632, swaps_in_pass=24, total_swaps=685
+  pass 10: objective=0.0101109, swaps_in_pass=17, total_swaps=702
+  pass 11: objective=0.0101109, swaps_in_pass=0, total_swaps=702
+restart 30/50 (random) done: objective=0.0101109, swaps=702, passes=11
+restart 31/50 (random): initial objective=0.139704
+  pass 1: objective=0.0384703, swaps_in_pass=257, total_swaps=257
+  pass 2: objective=0.02313, swaps_in_pass=120, total_swaps=377
+  pass 3: objective=0.0163623, swaps_in_pass=82, total_swaps=459
+  pass 4: objective=0.0137367, swaps_in_pass=56, total_swaps=515
+  pass 5: objective=0.0120461, swaps_in_pass=28, total_swaps=543
+  pass 6: objective=0.0112851, swaps_in_pass=21, total_swaps=564
+  pass 7: objective=0.0103392, swaps_in_pass=17, total_swaps=581
+  pass 8: objective=0.00973038, swaps_in_pass=14, total_swaps=595
+  pass 9: objective=0.0096434, swaps_in_pass=4, total_swaps=599
+  pass 10: objective=0.0096434, swaps_in_pass=0, total_swaps=599
+restart 31/50 (random) done: objective=0.0096434, swaps=599, passes=10
+restart 32/50 (random): initial objective=0.145999
+  pass 1: objective=0.0407371, swaps_in_pass=250, total_swaps=250
+  pass 2: objective=0.0277669, swaps_in_pass=119, total_swaps=369
+  pass 3: objective=0.0220102, swaps_in_pass=82, total_swaps=451
+  pass 4: objective=0.0171342, swaps_in_pass=78, total_swaps=529
+  pass 5: objective=0.0138073, swaps_in_pass=45, total_swaps=574
+  pass 6: objective=0.0125843, swaps_in_pass=27, total_swaps=601
+  pass 7: objective=0.0123723, swaps_in_pass=8, total_swaps=609
+  pass 8: objective=0.0123723, swaps_in_pass=0, total_swaps=609
+restart 32/50 (random) done: objective=0.0123723, swaps=609, passes=8
+restart 33/50 (random): initial objective=0.142439
+  pass 1: objective=0.0388345, swaps_in_pass=258, total_swaps=258
+  pass 2: objective=0.0251522, swaps_in_pass=133, total_swaps=391
+  pass 3: objective=0.0186345, swaps_in_pass=90, total_swaps=481
+  pass 4: objective=0.0146227, swaps_in_pass=66, total_swaps=547
+  pass 5: objective=0.0117362, swaps_in_pass=54, total_swaps=601
+  pass 6: objective=0.00996956, swaps_in_pass=29, total_swaps=630
+  pass 7: objective=0.00873559, swaps_in_pass=26, total_swaps=656
+  pass 8: objective=0.00824092, swaps_in_pass=16, total_swaps=672
+  pass 9: objective=0.00820831, swaps_in_pass=2, total_swaps=674
+  pass 10: objective=0.00820831, swaps_in_pass=0, total_swaps=674
+restart 33/50 (random) done: objective=0.00820831, swaps=674, passes=10
+restart 34/50 (random): initial objective=0.136432
+  pass 1: objective=0.0361111, swaps_in_pass=255, total_swaps=255
+  pass 2: objective=0.023641, swaps_in_pass=101, total_swaps=356
+  pass 3: objective=0.0192324, swaps_in_pass=65, total_swaps=421
+  pass 4: objective=0.0155306, swaps_in_pass=55, total_swaps=476
+  pass 5: objective=0.013753, swaps_in_pass=39, total_swaps=515
+  pass 6: objective=0.0126223, swaps_in_pass=25, total_swaps=540
+  pass 7: objective=0.0115569, swaps_in_pass=23, total_swaps=563
+  pass 8: objective=0.0110731, swaps_in_pass=15, total_swaps=578
+  pass 9: objective=0.0107306, swaps_in_pass=4, total_swaps=582
+  pass 10: objective=0.0104044, swaps_in_pass=9, total_swaps=591
+  pass 11: objective=0.0103501, swaps_in_pass=2, total_swaps=593
+  pass 12: objective=0.0101979, swaps_in_pass=4, total_swaps=597
+  pass 13: objective=0.0101979, swaps_in_pass=0, total_swaps=597
+restart 34/50 (random) done: objective=0.0101979, swaps=597, passes=13
+restart 35/50 (random): initial objective=0.149446
+  pass 1: objective=0.0413894, swaps_in_pass=255, total_swaps=255
+  pass 2: objective=0.0287399, swaps_in_pass=102, total_swaps=357
+  pass 3: objective=0.0231192, swaps_in_pass=81, total_swaps=438
+  pass 4: objective=0.019526, swaps_in_pass=66, total_swaps=504
+  pass 5: objective=0.0154273, swaps_in_pass=68, total_swaps=572
+  pass 6: objective=0.0134975, swaps_in_pass=45, total_swaps=617
+  pass 7: objective=0.0115025, swaps_in_pass=41, total_swaps=658
+  pass 8: objective=0.011035, swaps_in_pass=17, total_swaps=675
+  pass 9: objective=0.0109698, swaps_in_pass=4, total_swaps=679
+  pass 10: objective=0.0109263, swaps_in_pass=2, total_swaps=681
+  pass 11: objective=0.0109263, swaps_in_pass=0, total_swaps=681
+restart 35/50 (random) done: objective=0.0109263, swaps=681, passes=11
+restart 36/50 (random): initial objective=0.157898
+  pass 1: objective=0.0426778, swaps_in_pass=274, total_swaps=274
+  pass 2: objective=0.0261687, swaps_in_pass=125, total_swaps=399
+  pass 3: objective=0.0207219, swaps_in_pass=83, total_swaps=482
+  pass 4: objective=0.0174386, swaps_in_pass=50, total_swaps=532
+  pass 5: objective=0.0151229, swaps_in_pass=41, total_swaps=573
+  pass 6: objective=0.0139106, swaps_in_pass=37, total_swaps=610
+  pass 7: objective=0.0132746, swaps_in_pass=22, total_swaps=632
+  pass 8: objective=0.0129159, swaps_in_pass=11, total_swaps=643
+  pass 9: objective=0.0125897, swaps_in_pass=6, total_swaps=649
+  pass 10: objective=0.0123505, swaps_in_pass=7, total_swaps=656
+  pass 11: objective=0.0123505, swaps_in_pass=0, total_swaps=656
+restart 36/50 (random) done: objective=0.0123505, swaps=656, passes=11
+restart 37/50 (random): initial objective=0.147489
+  pass 1: objective=0.0430202, swaps_in_pass=252, total_swaps=252
+  pass 2: objective=0.0284464, swaps_in_pass=129, total_swaps=381
+  pass 3: objective=0.020037, swaps_in_pass=100, total_swaps=481
+  pass 4: objective=0.0156067, swaps_in_pass=58, total_swaps=539
+  pass 5: objective=0.0129485, swaps_in_pass=51, total_swaps=590
+  pass 6: objective=0.011459, swaps_in_pass=32, total_swaps=622
+  pass 7: objective=0.0105295, swaps_in_pass=22, total_swaps=644
+  pass 8: objective=0.00995325, swaps_in_pass=15, total_swaps=659
+  pass 9: objective=0.00974125, swaps_in_pass=7, total_swaps=666
+  pass 10: objective=0.00974125, swaps_in_pass=0, total_swaps=666
+restart 37/50 (random) done: objective=0.00974125, swaps=666, passes=10
+restart 38/50 (random): initial objective=0.160334
+  pass 1: objective=0.0361763, swaps_in_pass=276, total_swaps=276
+  pass 2: objective=0.0241466, swaps_in_pass=116, total_swaps=392
+  pass 3: objective=0.0196782, swaps_in_pass=69, total_swaps=461
+  pass 4: objective=0.0164547, swaps_in_pass=48, total_swaps=509
+  pass 5: objective=0.0127473, swaps_in_pass=53, total_swaps=562
+  pass 6: objective=0.0105077, swaps_in_pass=41, total_swaps=603
+  pass 7: objective=0.00965427, swaps_in_pass=27, total_swaps=630
+  pass 8: objective=0.00962166, swaps_in_pass=5, total_swaps=635
+  pass 9: objective=0.00953468, swaps_in_pass=2, total_swaps=637
+  pass 10: objective=0.00953468, swaps_in_pass=0, total_swaps=637
+restart 38/50 (random) done: objective=0.00953468, swaps=637, passes=10
+restart 39/50 (random): initial objective=0.156632
+  pass 1: objective=0.0444934, swaps_in_pass=252, total_swaps=252
+  pass 2: objective=0.0292998, swaps_in_pass=136, total_swaps=388
+  pass 3: objective=0.0222603, swaps_in_pass=92, total_swaps=480
+  pass 4: objective=0.0167754, swaps_in_pass=80, total_swaps=560
+  pass 5: objective=0.0137639, swaps_in_pass=54, total_swaps=614
+  pass 6: objective=0.0116873, swaps_in_pass=51, total_swaps=665
+  pass 7: objective=0.0100511, swaps_in_pass=39, total_swaps=704
+  pass 8: objective=0.00943683, swaps_in_pass=20, total_swaps=724
+  pass 9: objective=0.00916504, swaps_in_pass=6, total_swaps=730
+  pass 10: objective=0.00916504, swaps_in_pass=0, total_swaps=730
+restart 39/50 (random) done: objective=0.00916504, swaps=730, passes=10
+restart 40/50 (random): initial objective=0.155474
+  pass 1: objective=0.0410307, swaps_in_pass=258, total_swaps=258
+  pass 2: objective=0.0254077, swaps_in_pass=121, total_swaps=379
+  pass 3: objective=0.0191672, swaps_in_pass=75, total_swaps=454
+  pass 4: objective=0.0155034, swaps_in_pass=61, total_swaps=515
+  pass 5: objective=0.0133127, swaps_in_pass=41, total_swaps=556
+  pass 6: objective=0.0113612, swaps_in_pass=44, total_swaps=600
+  pass 7: objective=0.0103773, swaps_in_pass=30, total_swaps=630
+  pass 8: objective=0.00992607, swaps_in_pass=14, total_swaps=644
+  pass 9: objective=0.00962166, swaps_in_pass=8, total_swaps=652
+  pass 10: objective=0.00936073, swaps_in_pass=7, total_swaps=659
+  pass 11: objective=0.0090998, swaps_in_pass=9, total_swaps=668
+  pass 12: objective=0.0090998, swaps_in_pass=0, total_swaps=668
+restart 40/50 (random) done: objective=0.0090998, swaps=668, passes=12
+restart 41/50 (random): initial objective=0.144341
+  pass 1: objective=0.0398674, swaps_in_pass=254, total_swaps=254
+  pass 2: objective=0.0274027, swaps_in_pass=118, total_swaps=372
+  pass 3: objective=0.0202327, swaps_in_pass=88, total_swaps=460
+  pass 4: objective=0.0170472, swaps_in_pass=62, total_swaps=522
+  pass 5: objective=0.0142096, swaps_in_pass=49, total_swaps=571
+  pass 6: objective=0.0122527, swaps_in_pass=31, total_swaps=602
+  pass 7: objective=0.0109806, swaps_in_pass=21, total_swaps=623
+  pass 8: objective=0.0101544, swaps_in_pass=16, total_swaps=639
+  pass 9: objective=0.00889324, swaps_in_pass=21, total_swaps=660
+  pass 10: objective=0.00818113, swaps_in_pass=17, total_swaps=677
+  pass 11: objective=0.00787128, swaps_in_pass=10, total_swaps=687
+  pass 12: objective=0.00767558, swaps_in_pass=7, total_swaps=694
+  pass 13: objective=0.00755599, swaps_in_pass=4, total_swaps=698
+  pass 14: objective=0.00729506, swaps_in_pass=7, total_swaps=705
+  pass 15: objective=0.00729506, swaps_in_pass=0, total_swaps=705
+restart 41/50 (random) done: objective=0.00729506, swaps=705, passes=15
+restart 42/50 (random): initial objective=0.159915
+  pass 1: objective=0.0384975, swaps_in_pass=271, total_swaps=271
+  pass 2: objective=0.0237497, swaps_in_pass=110, total_swaps=381
+  pass 3: objective=0.0190802, swaps_in_pass=81, total_swaps=462
+  pass 4: objective=0.0167808, swaps_in_pass=42, total_swaps=504
+  pass 5: objective=0.0148347, swaps_in_pass=36, total_swaps=540
+  pass 6: objective=0.0135247, swaps_in_pass=34, total_swaps=574
+  pass 7: objective=0.0120896, swaps_in_pass=26, total_swaps=600
+  pass 8: objective=0.0108828, swaps_in_pass=24, total_swaps=624
+  pass 9: objective=0.0100565, swaps_in_pass=16, total_swaps=640
+  pass 10: objective=0.00990433, swaps_in_pass=5, total_swaps=645
+  pass 11: objective=0.00981735, swaps_in_pass=2, total_swaps=647
+  pass 12: objective=0.00978474, swaps_in_pass=2, total_swaps=649
+  pass 13: objective=0.00974125, swaps_in_pass=4, total_swaps=653
+  pass 14: objective=0.00974125, swaps_in_pass=0, total_swaps=653
+restart 42/50 (random) done: objective=0.00974125, swaps=653, passes=14
+restart 43/50 (random): initial objective=0.157773
+  pass 1: objective=0.0399435, swaps_in_pass=264, total_swaps=264
+  pass 2: objective=0.0230322, swaps_in_pass=108, total_swaps=372
+  pass 3: objective=0.0183518, swaps_in_pass=67, total_swaps=439
+  pass 4: objective=0.0153185, swaps_in_pass=53, total_swaps=492
+  pass 5: objective=0.0141226, swaps_in_pass=24, total_swaps=516
+  pass 6: objective=0.0135899, swaps_in_pass=20, total_swaps=536
+  pass 7: objective=0.0128397, swaps_in_pass=22, total_swaps=558
+  pass 8: objective=0.0122962, swaps_in_pass=18, total_swaps=576
+  pass 9: objective=0.0121222, swaps_in_pass=6, total_swaps=582
+  pass 10: objective=0.0118178, swaps_in_pass=5, total_swaps=587
+  pass 11: objective=0.0116547, swaps_in_pass=3, total_swaps=590
+  pass 12: objective=0.0111872, swaps_in_pass=13, total_swaps=603
+  pass 13: objective=0.0108284, swaps_in_pass=8, total_swaps=611
+  pass 14: objective=0.0107088, swaps_in_pass=4, total_swaps=615
+  pass 15: objective=0.0107088, swaps_in_pass=0, total_swaps=615
+restart 43/50 (random) done: objective=0.0107088, swaps=615, passes=15
+restart 44/50 (random): initial objective=0.125446
+  pass 1: objective=0.0427919, swaps_in_pass=241, total_swaps=241
+  pass 2: objective=0.0300391, swaps_in_pass=103, total_swaps=344
+  pass 3: objective=0.0225375, swaps_in_pass=82, total_swaps=426
+  pass 4: objective=0.0186019, swaps_in_pass=61, total_swaps=487
+  pass 5: objective=0.0155686, swaps_in_pass=45, total_swaps=532
+  pass 6: objective=0.0140139, swaps_in_pass=36, total_swaps=568
+  pass 7: objective=0.0137312, swaps_in_pass=8, total_swaps=576
+  pass 8: objective=0.0136878, swaps_in_pass=2, total_swaps=578
+  pass 9: objective=0.0136878, swaps_in_pass=0, total_swaps=578
+restart 44/50 (random) done: objective=0.0136878, swaps=578, passes=9
+restart 45/50 (random): initial objective=0.159404
+  pass 1: objective=0.0446836, swaps_in_pass=263, total_swaps=263
+  pass 2: objective=0.0278648, swaps_in_pass=126, total_swaps=389
+  pass 3: objective=0.0221352, swaps_in_pass=80, total_swaps=469
+  pass 4: objective=0.017955, swaps_in_pass=72, total_swaps=541
+  pass 5: objective=0.0159763, swaps_in_pass=43, total_swaps=584
+  pass 6: objective=0.0142096, swaps_in_pass=35, total_swaps=619
+  pass 7: objective=0.0130898, swaps_in_pass=17, total_swaps=636
+  pass 8: objective=0.0120787, swaps_in_pass=25, total_swaps=661
+  pass 9: objective=0.0119156, swaps_in_pass=6, total_swaps=667
+  pass 10: objective=0.0119156, swaps_in_pass=0, total_swaps=667
+restart 45/50 (random) done: objective=0.0119156, swaps=667, passes=10
+restart 46/50 (heuristic): initial objective=0.0945369
+  pass 1: objective=0.0305121, swaps_in_pass=234, total_swaps=234
+  pass 2: objective=0.0215264, swaps_in_pass=109, total_swaps=343
+  pass 3: objective=0.0178789, swaps_in_pass=64, total_swaps=407
+  pass 4: objective=0.0154762, swaps_in_pass=40, total_swaps=447
+  pass 5: objective=0.0148728, swaps_in_pass=21, total_swaps=468
+  pass 6: objective=0.0143836, swaps_in_pass=18, total_swaps=486
+  pass 7: objective=0.0135464, swaps_in_pass=19, total_swaps=505
+  pass 8: objective=0.0129267, swaps_in_pass=19, total_swaps=524
+  pass 9: objective=0.0122635, swaps_in_pass=12, total_swaps=536
+  pass 10: objective=0.0116982, swaps_in_pass=15, total_swaps=551
+  pass 11: objective=0.0115351, swaps_in_pass=6, total_swaps=557
+  pass 12: objective=0.0114916, swaps_in_pass=2, total_swaps=559
+  pass 13: objective=0.0114916, swaps_in_pass=0, total_swaps=559
+restart 46/50 (heuristic) done: objective=0.0114916, swaps=559, passes=13
+restart 47/50 (heuristic): initial objective=0.0945369
+  pass 1: objective=0.026272, swaps_in_pass=222, total_swaps=222
+  pass 2: objective=0.0181887, swaps_in_pass=99, total_swaps=321
+  pass 3: objective=0.0124157, swaps_in_pass=75, total_swaps=396
+  pass 4: objective=0.00911068, swaps_in_pass=51, total_swaps=447
+  pass 5: objective=0.00820831, swaps_in_pass=27, total_swaps=474
+  pass 6: objective=0.00763209, swaps_in_pass=19, total_swaps=493
+  pass 7: objective=0.00739291, swaps_in_pass=10, total_swaps=503
+  pass 8: objective=0.00706675, swaps_in_pass=9, total_swaps=512
+  pass 9: objective=0.00682757, swaps_in_pass=6, total_swaps=518
+  pass 10: objective=0.00682757, swaps_in_pass=0, total_swaps=518
+restart 47/50 (heuristic) done: objective=0.00682757, swaps=518, passes=10
+restart 48/50 (heuristic): initial objective=0.0945369
+  pass 1: objective=0.0269298, swaps_in_pass=232, total_swaps=232
+  pass 2: objective=0.0177865, swaps_in_pass=106, total_swaps=338
+  pass 3: objective=0.0127202, swaps_in_pass=74, total_swaps=412
+  pass 4: objective=0.0106001, swaps_in_pass=45, total_swaps=457
+  pass 5: objective=0.00989346, swaps_in_pass=21, total_swaps=478
+  pass 6: objective=0.00899109, swaps_in_pass=19, total_swaps=497
+  pass 7: objective=0.00841487, swaps_in_pass=17, total_swaps=514
+  pass 8: objective=0.00831159, swaps_in_pass=3, total_swaps=517
+  pass 9: objective=0.00816482, swaps_in_pass=5, total_swaps=522
+  pass 10: objective=0.00807784, swaps_in_pass=2, total_swaps=524
+  pass 11: objective=0.00803436, swaps_in_pass=2, total_swaps=526
+  pass 12: objective=0.00802348, swaps_in_pass=2, total_swaps=528
+  pass 13: objective=0.00802348, swaps_in_pass=0, total_swaps=528
+restart 48/50 (heuristic) done: objective=0.00802348, swaps=528, passes=13
+restart 49/50 (heuristic): initial objective=0.0945369
+  pass 1: objective=0.027506, swaps_in_pass=216, total_swaps=216
+  pass 2: objective=0.0184605, swaps_in_pass=96, total_swaps=312
+  pass 3: objective=0.0158621, swaps_in_pass=50, total_swaps=362
+  pass 4: objective=0.0140574, swaps_in_pass=39, total_swaps=401
+  pass 5: objective=0.012731, swaps_in_pass=30, total_swaps=431
+  pass 6: objective=0.0107197, swaps_in_pass=35, total_swaps=466
+  pass 7: objective=0.0100783, swaps_in_pass=21, total_swaps=487
+  pass 8: objective=0.00980648, swaps_in_pass=10, total_swaps=497
+  pass 9: objective=0.00946945, swaps_in_pass=4, total_swaps=501
+  pass 10: objective=0.00946945, swaps_in_pass=0, total_swaps=501
+restart 49/50 (heuristic) done: objective=0.00946945, swaps=501, passes=10
+restart 50/50 (heuristic): initial objective=0.0945369
+  pass 1: objective=0.0262013, swaps_in_pass=235, total_swaps=235
+  pass 2: objective=0.0204664, swaps_in_pass=82, total_swaps=317
+  pass 3: objective=0.0160905, swaps_in_pass=77, total_swaps=394
+  pass 4: objective=0.0138998, swaps_in_pass=40, total_swaps=434
+  pass 5: objective=0.0117254, swaps_in_pass=48, total_swaps=482
+  pass 6: objective=0.0109045, swaps_in_pass=25, total_swaps=507
+  pass 7: objective=0.0101979, swaps_in_pass=15, total_swaps=522
+  pass 8: objective=0.00967602, swaps_in_pass=9, total_swaps=531
+  pass 9: objective=0.00967602, swaps_in_pass=0, total_swaps=531
+restart 50/50 (heuristic) done: objective=0.00967602, swaps=531, passes=9
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Gurobi: solver params — AggFill=1, BarConvTol=1e-05, BarHomogeneous=1, Crossover=0, Method=2, Presolve=2
+VRES capacity variables: 81 of 114 (omitted when max cap=0: 33); UBs from input min=0.0000 GW, max=84.7160 GW.
+DC transmission cap UB: 100.000000 GW (fixed artificial bound).
+H2 pipeline cap UB: 100.000000 GW (fixed artificial bound).
+Li-ion cap UB: 200.0 GWh per region (fixed artificial bound).
+H2 cavern: 10 regions with storage vars; when salt CSV is loaded, UB [GWh] = min(200000.0, salt input per region). Effective min=200000.0000, max=200000.0000.
+H2 conversion caps: electrolyzer <= 200.0 GW, CCGT <= 200.0 GW per region.
+Gurobi: optimizing (solver progress below)...
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 389669 rows, 196755 columns and 1906830 nonzeros
+Model fingerprint: 0x8cdb68b3
+Coefficient statistics:
+  Matrix range     [2e-05, 2e+01]
+  Objective range  [2e-05, 1e+00]
+  Bounds range     [5e-03, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 13007 rows and 10536 columns
+Presolve time: 4.33s
+Presolved: 376662 rows, 186219 columns, 1896819 nonzeros
+Elapsed ordering time = 12s
+Elapsed ordering time = 15s
+Elapsed ordering time = 20s
+Ordering time: 127.37s
+
+Barrier statistics:
+ Dense cols : 377
+ AA' NZ     : 5.635e+06
+ Factor NZ  : 1.567e+08 (roughly 1.5 GB of memory)
+ Factor Ops : 8.143e+11 (roughly 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   1.75406073e+05 -2.45674028e+08  1.74e+06 5.00e-01  1.37e+06   146s
+   1   2.04079874e+05 -1.49003116e+08  1.59e+06 4.22e+00  9.28e+05   149s
+   2   1.71200122e+05 -8.77323032e+07  1.25e+06 1.74e+00  6.70e+05   152s
+   3   1.31067463e+05 -6.64594440e+07  9.28e+05 9.47e-01  4.91e+05   155s
+   4   2.39410053e+04 -2.60146925e+07  2.57e+05 3.50e-01  5.13e+04   159s
+   5   1.32552612e+04 -1.54058394e+07  1.51e+05 2.13e-01  2.24e+04   163s
+   6   6.19108859e+03 -8.27809981e+06  1.01e+05 1.17e-01  7.94e+03   168s
+   7   2.63642705e+03 -3.73930096e+06  5.23e+04 5.31e-02  2.19e+03   173s
+   8   1.93171167e+03 -1.92752600e+06  2.94e+04 2.61e-02  9.23e+02   178s
+   9   1.73711863e+03 -1.02640341e+06  1.42e+04 1.77e-02  4.60e+02   203s
+  10   1.63821466e+03 -3.80521467e+05  6.88e+03 8.82e-03  1.68e+02   230s
+  11   1.57360111e+03 -1.73955276e+05  2.55e+03 4.05e-03  7.41e+01   260s
+  12   1.53996577e+03 -9.40076577e+04  1.15e+03 1.96e-03  3.95e+01   287s
+  13   1.48875436e+03 -6.37482156e+04  2.24e+02 1.73e-03  2.59e+01   311s
+  14   1.34375066e+03 -2.22349675e+04  2.88e+00 1.74e-03  9.23e+00   337s
+  15   7.71986612e+02 -2.28610038e+03  2.46e-01 1.96e-04  1.19e+00   377s
+  16   4.34787639e+02 -1.26456915e+03  5.31e-02 1.16e-04  6.59e-01   439s
+  17   4.01991715e+02 -6.74278550e+02  4.81e-02 6.40e-05  4.16e-01   492s
+  18   3.50409731e+02 -4.69872959e+02  3.68e-02 4.53e-05  3.16e-01   541s
+  19   3.06941473e+02 -3.59834185e+02  2.85e-02 3.55e-05  2.57e-01   590s
+  20   2.85775719e+02 -2.29068578e+02  2.56e-02 2.46e-05  1.98e-01   653s
+  21   2.14265764e+02 -1.71428092e+02  7.87e-02 2.06e-05  1.48e-01   727s
+  22   1.94706048e+02 -9.37594207e+01  6.42e-02 1.31e-05  1.10e-01   802s
+  23   1.47811057e+02 -4.55852358e+00  7.75e-02 7.72e-06  5.82e-02   878s
+  24   1.32277784e+02  1.26488623e+01  5.19e-02 6.46e-06  4.57e-02   920s
+  25   1.25038243e+02  5.95565153e+01  3.66e-02 3.13e-06  2.50e-02   961s
+  26   1.22280354e+02  6.45462677e+01  3.21e-02 2.77e-06  2.20e-02   998s
+  27   1.21610085e+02  7.61769886e+01  3.10e-02 1.95e-06  1.73e-02  1036s
+  28   1.19237608e+02  7.64471658e+01  2.67e-02 1.93e-06  1.63e-02  1075s
+  29   1.16684151e+02  8.68937659e+01  2.23e-02 1.17e-06  1.14e-02  1118s
+  30   1.15735870e+02  8.76292679e+01  2.07e-02 1.12e-06  1.07e-02  1158s
+  31   1.11839104e+02  9.47382586e+01  1.43e-02 5.98e-07  6.51e-03  1201s
+  32   1.09059962e+02  9.54196085e+01  9.70e-03 5.50e-07  5.20e-03  1244s
+  33   1.07375525e+02  9.94134589e+01  6.75e-03 2.70e-07  3.03e-03  1287s
+  34   1.06280426e+02  1.01068960e+02  4.82e-03 1.61e-07  1.98e-03  1330s
+  35   1.05705764e+02  1.01698066e+02  3.77e-03 1.21e-07  1.53e-03  1370s
+  36   1.05296993e+02  1.02293862e+02  3.01e-03 8.50e-08  1.14e-03  1414s
+  37   1.05150269e+02  1.02563940e+02  2.73e-03 6.83e-08  9.85e-04  1453s
+  38   1.04726328e+02  1.02824791e+02  1.91e-03 5.37e-08  7.24e-04  1497s
+  39   1.04548304e+02  1.02930353e+02  1.54e-03 4.80e-08  6.16e-04  1539s
+  40   1.04396615e+02  1.03127769e+02  1.22e-03 3.75e-08  4.83e-04  1582s
+  41   1.04245394e+02  1.03327388e+02  8.84e-04 2.71e-08  3.50e-04  1625s
+  42   1.04138290e+02  1.03469113e+02  6.41e-04 2.15e-08  2.55e-04  1668s
+  43   1.04057214e+02  1.03576082e+02  4.54e-04 2.62e-08  1.84e-04  1711s
+  44   1.04000984e+02  1.03677893e+02  3.22e-04 2.96e-08  1.24e-04  1754s
+  45   1.03972321e+02  1.03734174e+02  2.55e-04 2.98e-08  9.13e-05  1800s
+  46   1.03929789e+02  1.03761475e+02  1.55e-04 2.94e-08  6.47e-05  1845s
+  47   1.03914801e+02  1.03792715e+02  1.19e-04 2.74e-08  4.71e-05  1890s
+  48   1.03903179e+02  1.03807525e+02  9.18e-05 2.60e-08  3.70e-05  1934s
+  49   1.03897307e+02  1.03824437e+02  7.77e-05 2.40e-08  2.83e-05  1980s
+  50   1.03893458e+02  1.03835731e+02  6.82e-05 2.20e-08  2.25e-05  2026s
+  51   1.03883310e+02  1.03841171e+02  4.32e-05 1.98e-08  1.65e-05  2073s
+  52   1.03880808e+02  1.03849047e+02  3.70e-05 1.57e-08  1.25e-05  2121s
+  53   1.03877980e+02  1.03854077e+02  3.00e-05 1.27e-08  9.43e-06  2172s
+  54   1.03876432e+02  1.03857336e+02  2.63e-05 1.03e-08  7.54e-06  2227s
+  55   1.03872353e+02  1.03858435e+02  1.59e-05 9.59e-09  5.57e-06  2281s
+  56   1.03870528e+02  1.03860895e+02  1.14e-05 7.57e-09  3.87e-06  2335s
+  57   1.03869400e+02  1.03862459e+02  8.53e-06 5.92e-09  2.80e-06  2392s
+  58   1.03868647e+02  1.03863060e+02  6.59e-06 5.22e-09  2.27e-06  2449s
+  59   1.03867906e+02  1.03863990e+02  4.70e-06 4.30e-09  1.59e-06  2504s
+  60   1.03867549e+02  1.03864989e+02  3.79e-06 3.31e-09  1.03e-06  2571s
+  61   1.03867088e+02  1.03865104e+02  2.59e-06 3.26e-09  8.06e-07  2637s
+  62   1.03866838e+02  1.03865400e+02  5.72e-06 3.05e-09  5.85e-07  2695s
+  63   1.03866802e+02  1.03865448e+02  1.68e-05 3.05e-09  5.51e-07  2743s
+  64   1.03866713e+02  1.03865555e+02  1.47e-05 3.05e-09  4.73e-07  2792s
+  65   1.03866462e+02  1.03865856e+02  1.54e-05 3.00e-09  2.52e-07  2846s
+  66   1.03866416e+02  1.03865898e+02  1.34e-05 2.96e-09  2.15e-07  2895s
+  67   1.03866346e+02  1.03865954e+02  1.03e-05 2.86e-09  1.64e-07  2944s
+  68   1.03866304e+02  1.03865975e+02  3.89e-05 2.82e-09  1.37e-07  2992s
+
+Barrier solved model in 68 iterations and 2992.40 seconds (193.70 work units)
+Optimal objective 1.03866304e+02
+
+Gurobi: finished. Status=2  Obj=103.86630350811143
+{
+  "task_id": 287,
+  "prefix": "reg_K30_year2018_kmeds_LS_extremevalue_perc_days_under_x_0.5_task287",
+  "run_record": "/home/otr70680/Results/no_weekly_weights/reg_K30_year2018_kmeds_LS_extremevalue_perc_days_under_x_0.5_task287/run_record.json",
+  "tsa": true,
+  "solver_mode": "medoid",
+  "typical_period_ids": [
+    263,
+    228,
+    304,
+    37,
+    175,
+    108,
+    157,
+    43,
+    24,
+    331,
+    144,
+    69,
+    338,
+    352,
+    347,
+    113,
+    27,
+    315,
+    9,
+    340,
+    290,
+    38,
+    238,
+    34,
+    16,
+    51,
+    137,
+    216,
+    264,
+    71
+  ],
+  "n_original_periods": 365,
+  "status": 2,
+  "TAC": 103.86630350811143,
+  "timing_s": {
+    "read_in": 0.21126073296181858,
+    "typical_selection": 1.0048836750211194,
+    "local_search": 2342.4075038329465,
+    "representation": 2342.4075038329465,
+    "gurobi_wall": 3000.342069347971,
+    "gurobi_build": 6.168390619917773,
+    "gurobi_optimize": 2993.9165839430643,
+    "total": 5343.965949907084
+  }
+}
+DONE aggregation task_id=287 -> /home/otr70680/Results/no_weekly_weights

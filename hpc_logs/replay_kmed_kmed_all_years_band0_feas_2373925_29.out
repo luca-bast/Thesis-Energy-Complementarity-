@@ -1,0 +1,91 @@
+Replay task 29: /home/otr70680/Results/kmed_kmed_all_years/reg_K30_year2009_kmeds_kmed_efficiency_metric_task181/run_record.json
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 38.28s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922276 rows, 1787465 columns and 9424776 nonzeros
+Model fingerprint: 0x55d9079e
+Coefficient statistics:
+  Matrix range     [1e-03, 2e+01]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e-06, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 2569829 rows and 9609 columns
+Presolve time: 4.15s
+Presolved: 352447 rows, 1777856 columns, 3735616 nonzeros
+Elapsed ordering time = 6s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Elapsed ordering time = 20s
+Elapsed ordering time = 25s
+Ordering time: 30.50s
+
+Barrier statistics:
+ AA' NZ     : 1.637e+06
+ Factor NZ  : 2.689e+07 (roughly 1.0 GB of memory)
+ Factor Ops : 3.614e+09 (less than 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   0.00000000e+00 -1.76027552e+06  1.47e+06 0.00e+00  3.96e+03    52s
+   1   0.00000000e+00 -2.03769282e+06  1.73e+05 1.32e-02  4.74e+02    62s
+   2   0.00000000e+00 -2.44153626e+06  5.82e+03 7.44e-04  1.65e+01    76s
+   3   0.00000000e+00 -1.19799281e+06  2.55e+02 2.13e-05  9.73e-01    94s
+   4   0.00000000e+00 -3.49705742e+05  9.72e+01 5.89e-06  2.17e-01   113s
+   5   0.00000000e+00 -1.82343386e+05  4.24e+01 2.93e-06  8.91e-02   125s
+   6   0.00000000e+00 -1.09346949e+05  2.69e+01 1.73e-06  5.05e-02   137s
+   7   0.00000000e+00 -7.02616156e+04  1.88e+01 1.10e-06  3.16e-02   149s
+   8   0.00000000e+00 -4.37553734e+04  1.35e+01 6.92e-07  1.98e-02   165s
+   9   0.00000000e+00 -3.63016126e+04  1.28e+01 5.71e-07  1.70e-02   177s
+  10   0.00000000e+00 -2.99906416e+04  1.17e+01 4.67e-07  1.50e-02   193s
+  11   0.00000000e+00 -2.47265431e+04  1.18e+01 3.80e-07  1.52e-02   213s
+  12   0.00000000e+00 -2.13894168e+06  1.18e+01 1.61e-08  1.62e+01   240s
+  13*  0.00000000e+00  3.57474239e+05  1.07e-01 4.09e-07  4.31e-04   257s
+  14*  0.00000000e+00  4.53209832e+11  1.07e-07 5.06e-07  4.31e-10   274s
+
+Barrier performed 14 iterations in 274.01 seconds (17.96 work units)
+Infeasible model
+
+{
+  "band_epsilon": null,
+  "feasibility_only": true,
+  "run_record_path": "/rwthfs/rz/cluster/home/otr70680/Results/kmed_kmed_all_years/reg_K30_year2009_kmeds_kmed_efficiency_metric_task181/run_record.json",
+  "prefix": "reg_K30_year2009_kmeds_kmed_efficiency_metric_task181",
+  "source_task_id": 181,
+  "year": 2009,
+  "tsa": true,
+  "solver_mode": "medoid",
+  "metric_name": "efficiency_metric",
+  "source_tac": 107.47500829888041,
+  "status": 3,
+  "replay_tac": null,
+  "runtime_s": 275.0717508792877,
+  "model_build_time_s": 38.27978704404086,
+  "feasible": false,
+  "summary_csv": "/home/otr70680/Results/kmed_kmed_all_years/replay_summary_band0_feas.csv"
+}
+DONE replay task_id=29 -> /home/otr70680/Results/kmed_kmed_all_years/replay_summary_band0_feas.csv

@@ -1,0 +1,93 @@
+Replay task 16: /home/otr70680/Results/l1_err_all_years/reg_K30_year1996_kmeds_LS_lp_error_1_task355/run_record.json
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 37.29s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922276 rows, 1787465 columns and 9423546 nonzeros
+Model fingerprint: 0xe472b503
+Coefficient statistics:
+  Matrix range     [1e-03, 2e+01]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e-05, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 2569409 rows and 4759 columns
+Presolve time: 3.48s
+Presolved: 352867 rows, 1782706 columns, 3747097 nonzeros
+Elapsed ordering time = 5s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Elapsed ordering time = 20s
+Elapsed ordering time = 25s
+Ordering time: 30.98s
+
+Barrier statistics:
+ AA' NZ     : 1.643e+06
+ Factor NZ  : 2.729e+07 (roughly 1.0 GB of memory)
+ Factor Ops : 3.716e+09 (less than 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   0.00000000e+00 -1.65427060e+06  1.32e+06 0.00e+00  2.53e+03    52s
+   1   0.00000000e+00 -1.81848895e+06  1.84e+05 1.03e-02  3.59e+02    63s
+   2   0.00000000e+00 -1.99059159e+06  3.84e+03 5.25e-04  7.98e+00    77s
+   3   0.00000000e+00 -4.21197895e+05  5.07e+02 1.11e-04  4.56e-01   102s
+   4   0.00000000e+00 -1.50092923e+05  1.32e+02 3.93e-05  8.50e-02   119s
+   5   0.00000000e+00 -8.26367691e+04  7.12e+01 2.16e-05  3.98e-02   131s
+   6   0.00000000e+00 -4.65363100e+04  2.92e+01 1.21e-05  1.78e-02   144s
+   7   0.00000000e+00 -3.02045793e+04  1.55e+01 7.86e-06  1.02e-02   158s
+   8   0.00000000e+00 -2.39064168e+04  9.59e+00 6.22e-06  7.54e-03   171s
+   9   0.00000000e+00 -6.77070119e+03  5.56e+00 1.75e-06  2.12e-03   188s
+  10   0.00000000e+00 -2.33176745e+03  3.41e+00 5.98e-07  7.29e-04   211s
+  11   0.00000000e+00 -1.69468362e+03  2.78e+00 4.34e-07  5.29e-04   228s
+  12   0.00000000e+00 -1.55772590e+03  2.62e+00 3.99e-07  4.87e-04   242s
+  13   0.00000000e+00 -1.37329073e+03  2.51e+00 3.51e-07  4.36e-04   255s
+  14   0.00000000e+00 -1.15094495e+03  2.43e+00 2.85e-07  6.87e-04   273s
+  15   0.00000000e+00 -5.66726826e+02  2.48e+00 9.71e-10  5.29e-02   297s
+  16*  0.00000000e+00  4.67745101e+06  9.61e-05 4.82e-09  1.80e-08   318s
+
+Barrier performed 16 iterations in 317.77 seconds (17.92 work units)
+Infeasible model
+
+{
+  "band_epsilon": null,
+  "feasibility_only": true,
+  "run_record_path": "/rwthfs/rz/cluster/home/otr70680/Results/l1_err_all_years/reg_K30_year1996_kmeds_LS_lp_error_1_task355/run_record.json",
+  "prefix": "reg_K30_year1996_kmeds_LS_lp_error_1_task355",
+  "source_task_id": 355,
+  "year": 1996,
+  "tsa": true,
+  "solver_mode": "medoid",
+  "metric_name": "lp_error",
+  "source_tac": 116.68828079364144,
+  "status": 3,
+  "replay_tac": null,
+  "runtime_s": 319.01474499702454,
+  "model_build_time_s": 37.29246922698803,
+  "feasible": false,
+  "summary_csv": "/home/otr70680/Results/l1_err_all_years/replay_summary_band0_feas.csv"
+}
+DONE replay task_id=16 -> /home/otr70680/Results/l1_err_all_years/replay_summary_band0_feas.csv

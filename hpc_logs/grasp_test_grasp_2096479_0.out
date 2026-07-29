@@ -1,0 +1,50 @@
+GRASP forward restart 1/2
+  construction: |I|=70, score=0.348718
+    LS swap: score=0.346159, total_swaps=1
+    LS swap: score=0.346077, total_swaps=2
+    LS swap: score=0.34604, total_swaps=3
+    LS swap: score=0.346014, total_swaps=4
+  restart done: score=0.346014
+GRASP forward restart 2/2
+  construction: |I|=70, score=0.348874
+    LS swap: score=0.346048, total_swaps=1
+    LS swap: score=0.346014, total_swaps=2
+  restart done: score=0.346014
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Full model: 8760 h, 38 regions, 86 transmission pairs, build 30.98s
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 2922276 rows, 1787454 columns and 9352087 nonzeros
+Model fingerprint: 0x1cd3af7b
+Coefficient statistics:
+  Matrix range     [1e-03, 2e+01]
+  Objective range  [2e-05, 1e-01]
+  Bounds range     [5e-03, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 86 rows and 48 columns (presolve time = 5s)...
+Presolve removed 86 rows and 48 columns
+Presolve time: 6.20s
+Presolved: 2922190 rows, 1787406 columns, 9351915 nonzeros

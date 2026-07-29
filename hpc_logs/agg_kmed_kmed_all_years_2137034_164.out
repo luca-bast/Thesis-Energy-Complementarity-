@@ -1,0 +1,176 @@
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2516023
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Set parameter OutputFlag to value 1
+Set parameter LogToConsole to value 1
+Set parameter Method to value 2
+Set parameter BarConvTol to value 1e-05
+Set parameter BarHomogeneous to value 1
+Set parameter Crossover to value 0
+Set parameter AggFill to value 1
+Set parameter Presolve to value 2
+Gurobi: solver params — AggFill=1, BarConvTol=1e-05, BarHomogeneous=1, Crossover=0, Method=2, Presolve=2
+VRES capacity variables: 81 of 114 (omitted when max cap=0: 33); UBs from input min=0.0000 GW, max=84.7160 GW.
+DC transmission cap UB: 100.000000 GW (fixed artificial bound).
+H2 pipeline cap UB: 100.000000 GW (fixed artificial bound).
+Li-ion cap UB: 200.0 GWh per region (fixed artificial bound).
+H2 cavern: 10 regions with storage vars; when salt CSV is loaded, UB [GWh] = min(200000.0, salt input per region). Effective min=200000.0000, max=200000.0000.
+H2 conversion caps: electrolyzer <= 200.0 GW, CCGT <= 200.0 GW per region.
+Gurobi: optimizing (solver progress below)...
+Gurobi Optimizer version 12.0.3 build v12.0.3rc0 (linux64 - "Rocky Linux 9.6 (Blue Onyx)")
+
+CPU model: Intel(R) Xeon(R) Platinum 8468, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 96 physical cores, 96 logical processors, using up to 32 threads
+
+Non-default parameters:
+Method  2
+BarConvTol  1e-05
+BarHomogeneous  1
+Crossover  0
+AggFill  1
+Presolve  2
+
+Academic license 2516023 - for non-commercial use only - registered to lu___@rwth-aachen.de
+Optimize a model with 389669 rows, 196755 columns and 1906022 nonzeros
+Model fingerprint: 0x4d20de5b
+Coefficient statistics:
+  Matrix range     [2e-05, 2e+01]
+  Objective range  [2e-05, 1e+00]
+  Bounds range     [5e-03, 2e+05]
+  RHS range        [3e-01, 1e+01]
+Presolve removed 12703 rows and 10422 columns
+Presolve time: 3.88s
+Presolved: 376966 rows, 186333 columns, 1896049 nonzeros
+Elapsed ordering time = 8s
+Elapsed ordering time = 10s
+Elapsed ordering time = 15s
+Ordering time: 93.12s
+
+Barrier statistics:
+ Dense cols : 377
+ AA' NZ     : 4.962e+06
+ Factor NZ  : 1.054e+08 (roughly 1.0 GB of memory)
+ Factor Ops : 3.975e+11 (roughly 1 second per iteration)
+ Threads    : 32
+
+                  Objective                Residual
+Iter       Primal          Dual         Primal    Dual     Compl     Time
+   0   3.87296542e+05 -1.55449069e+08  2.70e+06 3.09e-01  1.01e+06   106s
+   1   4.85517217e+05 -1.03415459e+08  2.37e+06 2.78e+00  6.66e+05   119s
+   2   2.94526783e+05 -5.05962404e+07  1.47e+06 2.95e-01  3.97e+05   133s
+   3   3.35858544e+04 -3.46973823e+07  1.56e+05 5.31e-01  4.71e+04   148s
+   4   9.70216912e+03 -1.92060902e+07  3.87e+04 3.43e-01  1.06e+04   164s
+   5   3.88621373e+03 -9.83384901e+06  1.10e+04 1.31e-01  3.25e+03   177s
+   6   2.55805316e+03 -2.06051662e+06  4.80e+03 8.71e-02  7.03e+02   192s
+   7   1.96514945e+03 -5.42840187e+05  2.09e+03 2.28e-02  1.74e+02   209s
+   8   1.55973396e+03 -6.27322962e+04  3.40e+02 3.39e-03  1.67e+01   227s
+   9   1.23007677e+03 -1.19645330e+04  3.59e+01 1.46e-03  2.63e+00   245s
+  10   5.92405553e+02 -1.55288980e+03  3.18e+00 2.13e-04  4.10e-01   268s
+  11   4.24645273e+02 -1.13103106e+03  1.41e+00 1.66e-04  2.96e-01   293s
+  12   4.01080850e+02 -1.12944123e+03  1.25e+00 1.56e-04  2.92e-01   327s
+  13   3.04751273e+02 -5.33425487e+02  6.47e-01 8.05e-05  1.60e-01   365s
+  14   2.79510690e+02 -2.37978901e+02  5.81e-01 3.73e-05  9.86e-02   395s
+  15   2.51535543e+02 -1.12293986e+02  4.47e-01 2.58e-05  6.92e-02   426s
+  16   1.91452083e+02 -6.80289528e+01  2.01e-01 2.08e-05  4.93e-02   464s
+  17   1.70366164e+02 -4.35285811e+01  1.40e-01 1.79e-05  4.07e-02   506s
+  18   1.63207638e+02 -2.38114132e+01  1.21e-01 1.57e-05  3.55e-02   527s
+  19   1.49688522e+02  1.79203949e+00  8.85e-02 1.24e-05  2.81e-02   549s
+  20   1.31975165e+02  2.97846516e+01  5.39e-02 8.82e-06  1.94e-02   569s
+  21   1.30887291e+02  3.81638086e+01  5.17e-02 7.74e-06  1.76e-02   590s
+  22   1.25968452e+02  5.57897568e+01  4.32e-02 5.57e-06  1.33e-02   609s
+  23   1.20066613e+02  6.95581020e+01  3.34e-02 3.84e-06  9.60e-03   631s
+  24   1.15768358e+02  7.54923346e+01  2.65e-02 3.05e-06  7.65e-03   649s
+  25   1.15173298e+02  7.92338372e+01  2.55e-02 2.59e-06  6.83e-03   670s
+  26   1.11706143e+02  8.73789089e+01  2.01e-02 1.55e-06  4.62e-03   692s
+  27   1.09667022e+02  9.05987412e+01  1.66e-02 1.15e-06  3.62e-03   713s
+  28   1.08331744e+02  9.34906971e+01  1.44e-02 7.98e-07  2.82e-03   734s
+  29   1.05664588e+02  9.55632821e+01  9.53e-03 5.57e-07  1.92e-03   755s
+  30   1.03975078e+02  9.67319930e+01  6.23e-03 4.32e-07  1.38e-03   776s
+  31   1.03177616e+02  9.81813632e+01  4.61e-03 2.76e-07  9.49e-04   797s
+  32   1.02590332e+02  9.93375693e+01  3.39e-03 1.61e-07  6.18e-04   818s
+  33   1.02095526e+02  9.98530755e+01  2.37e-03 1.09e-07  4.26e-04   839s
+  34   1.01791070e+02  1.00275168e+02  1.66e-03 7.17e-08  2.89e-04   859s
+  35   1.01590977e+02  1.00527429e+02  1.17e-03 5.02e-08  2.03e-04   877s
+  36   1.01503476e+02  1.00643276e+02  9.51e-04 4.04e-08  1.64e-04   894s
+  37   1.01436287e+02  1.00798176e+02  7.96e-04 2.63e-08  1.22e-04   912s
+  38   1.01392432e+02  1.00894967e+02  6.84e-04 1.84e-08  9.52e-05   932s
+  39   1.01296551e+02  1.00976797e+02  4.40e-04 1.70e-08  6.14e-05   952s
+  40   1.01249577e+02  1.01005455e+02  3.20e-04 1.74e-08  4.70e-05   973s
+  41   1.01234760e+02  1.01044533e+02  2.82e-04 1.74e-08  3.65e-05   993s
+  42   1.01205783e+02  1.01066736e+02  2.01e-04 1.67e-08  2.68e-05  1014s
+  43   1.01185833e+02  1.01089730e+02  1.48e-04 1.57e-08  1.85e-05  1035s
+  44   1.01174948e+02  1.01103366e+02  1.16e-04 1.42e-08  1.39e-05  1057s
+  45   1.01161405e+02  1.01112247e+02  7.57e-05 1.29e-08  9.67e-06  1079s
+  46   1.01154825e+02  1.01120061e+02  5.65e-05 1.07e-08  6.94e-06  1101s
+  47   1.01150075e+02  1.01126755e+02  4.18e-05 9.13e-09  4.75e-06  1124s
+  48   1.01145938e+02  1.01129071e+02  2.96e-05 8.53e-09  3.51e-06  1146s
+  49   1.01142850e+02  1.01131338e+02  2.05e-05 8.25e-09  2.45e-06  1167s
+  50   1.01141411e+02  1.01132946e+02  1.62e-05 8.10e-09  1.84e-06  1189s
+  51   1.01140026e+02  1.01134263e+02  1.17e-05 7.98e-09  1.29e-06  1211s
+  52   1.01139430e+02  1.01134720e+02  1.01e-05 7.67e-09  1.05e-06  1234s
+  53   1.01138927e+02  1.01134800e+02  8.52e-06 7.67e-09  9.40e-07  1258s
+  54   1.01138826e+02  1.01134889e+02  8.27e-06 7.52e-09  8.96e-07  1283s
+  55   1.01138303e+02  1.01135038e+02  6.74e-06 6.52e-09  7.41e-07  1308s
+  56   1.01137614e+02  1.01135368e+02  4.67e-06 5.54e-09  5.20e-07  1335s
+  57   1.01137151e+02  1.01135545e+02  3.25e-06 4.81e-09  3.81e-07  1361s
+  58   1.01136943e+02  1.01135679e+02  2.61e-06 4.07e-09  3.00e-07  1393s
+  59   1.01136754e+02  1.01135760e+02  2.06e-06 3.34e-09  2.35e-07  1423s
+  60   1.01136572e+02  1.01135862e+02  1.49e-06 3.00e-09  1.66e-07  1451s
+  61   1.01136431e+02  1.01135949e+02  1.51e-05 2.45e-09  1.12e-07  1478s
+
+Barrier solved model in 61 iterations and 1478.10 seconds (113.59 work units)
+Optimal objective 1.01136431e+02
+
+Gurobi: finished. Status=2  Obj=101.13643086214708
+{
+  "task_id": 164,
+  "prefix": "reg_K30_year1992_kmeds_kmed_efficiency_metric_task164",
+  "run_record": "/home/otr70680/Results/kmed_kmed_all_years/reg_K30_year1992_kmeds_kmed_efficiency_metric_task164/run_record.json",
+  "tsa": true,
+  "solver_mode": "medoid",
+  "typical_period_ids": [
+    231,
+    28,
+    239,
+    271,
+    40,
+    219,
+    3,
+    319,
+    43,
+    79,
+    268,
+    7,
+    314,
+    251,
+    217,
+    113,
+    24,
+    74,
+    352,
+    31,
+    47,
+    220,
+    67,
+    41,
+    105,
+    96,
+    327,
+    345,
+    44,
+    32
+  ],
+  "n_original_periods": 365,
+  "status": 2,
+  "TAC": 101.13643086214708,
+  "timing_s": {
+    "read_in": 0.1877611760282889,
+    "clustering": 0.8590280049247667,
+    "gurobi_wall": 1485.3714038300095,
+    "gurobi_build": 5.7897929640021175,
+    "gurobi_optimize": 1479.3827484629583,
+    "total": 1486.4184091390343
+  }
+}
+DONE aggregation task_id=164 -> /home/otr70680/Results/kmed_kmed_all_years
