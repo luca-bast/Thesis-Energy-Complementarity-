@@ -10,7 +10,7 @@ GUROBI_LICENSE_NAME = "gurobi.lic"
 
 
 def project_root() -> Path:
-    """Return ``_16_NEW`` root (directory containing this file)."""
+    """Returns root directory containing this file."""
     return Path(__file__).resolve().parent
 
 
